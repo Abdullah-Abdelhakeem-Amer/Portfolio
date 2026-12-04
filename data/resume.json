@@ -1,318 +1,371 @@
 {
   "personalInfo": {
-    "name": "Abdullah Abdelhakeem",
-    "title": "Senior Automotive Android Developer",
+    "name": "Abdullah Abdelhakeem Amer",
+    "title": "Senior Android Automotive & Embedded Systems Engineer | AAOS/AOSP • Linux Kernel • Binder IPC • HAL • Native Services • C++/Rust/Kotlin/Python | AI/LLM/AI Agents",
     "email": "abdullah.abdelhakeem25@gmail.com",
     "phone": "+201060178099",
-    "location": "Cairo, Egypt",
-    "linkedin": "https://linkedin.com/in/abdullah-abdelhakeem",
-    "github": "https://github.com/abdullah6484",
-    "website": "https://abdullah-abdelhakeem.dev"
+    "location": "Cairo, Egypt (Open to Relocation & Remote)",
+    "linkedin": "https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/",
+    "github": "https://github.com/AbdullahAbdelhakeem6484",
+    "website": "https://abdullah-abdelhakeem-amer.github.io/Portfolio/",
+    "youtube": "https://www.youtube.com/@abdullahabdelhakeem2092/playlists",
+    "calendly": "https://calendly.com/abdullah-abdelhakeem/personal-meeting"
   },
-  
-  "summary": "Experienced Senior Automotive Android Developer with 4+ years of expertise in AOSP customization, embedded systems, and vehicle integration. Proven track record of delivering production-ready automotive software solutions deployed in 100,000+ vehicles worldwide. Specialized in Android Automotive OS, embedded Linux, and real-time systems development.",
-  
+
+  "summary": "Senior Android Automotive (AAOS/AOSP) & Embedded Linux Systems Engineer with 5+ years of production automotive engineering experience across Tier-1 OEMs (VW Group, Porsche, BMW Group, APTIV, HELLA). Specializes in end-to-end platform and systems architecture spanning Linux Kernel, Device Drivers & Multi-SoC BSP, AIDL/HIDL HALs (VHAL, BroadcastRadio Tuner, Audio, Camera/EVS), Binder IPC, Native C++/Rust Services, CarService, HMI/UX (SystemUI, Car Launcher, Activities), and Edge AI / LLM / AI Agent integration.",
+
   "experience": [
     {
-      "company": "HELLA-Forvia",
-      "position": "Senior Automotive Android Developer",
-      "location": "Cairo, Egypt",
-      "startDate": "2022-03",
+      "company": "Luxoft Spain (Remote) — VW Group & Porsche",
+      "position": "Senior Android Automotive & Embedded Linux Engineer",
+      "location": "Remote (Spain / Europe)",
+      "startDate": "2026-08",
       "endDate": "Present",
-      "duration": "2+ years",
-      "description": "Leading automotive Android development initiatives for next-generation vehicle platforms",
+      "duration": "Current",
+      "description": "Architecting next-generation AAOS IVI platform features, zero-copy camera pipelines, closed-loop Linux kernel thermal/DVFS governance, and native Binder services for VW Group and Porsche platforms.",
       "achievements": [
-        "Developed custom AOSP builds for automotive ECUs with 40% performance improvement",
-        "Implemented Vehicle HAL integration supporting 50+ vehicle parameters",
-        "Led team of 5 developers in delivering production-ready IVI systems",
-        "Achieved ISO 26262 ASIL-B compliance for safety-critical components",
-        "Reduced boot time from 45s to 12s through system optimization"
+        "Engineered custom AAOS SystemUI and modular multi-display Car Launcher using Kotlin, MVI/MVVM, Jetpack StateFlow, Android Activities/TaskView, and CarUxRestrictions",
+        "Architected zero-copy 60fps Automotive EVS surround/rear-view camera preview pipelines over AIDL Camera HAL and SurfaceFlinger",
+        "Designed closed-loop Linux kernel thermal/power mitigation (step_wise, power_allocator, CPU/GPU DVFS, Thermal HAL AIDL) maintaining <43°C skin temperature under sustained load",
+        "Resolved kernel panics, race conditions, and memory pressure faults using ftrace, Perfetto, tombstone triage, lmkd/onTrimMemory tuning, and SELinux (.te) hardening",
+        "Built modular Python and Bash soak-test harnesses across camera, audio, and tuner workloads"
       ],
       "technologies": [
-        "Android Automotive OS",
+        "Android Automotive OS (AAOS)",
         "AOSP",
         "Kotlin",
-        "C/C++",
-        "Vehicle HAL",
-        "CAN Bus",
-        "Linux Kernel"
+        "Modern C++20",
+        "Binder IPC",
+        "AIDL",
+        "Automotive EVS",
+        "Linux Kernel",
+        "Thermal/DVFS",
+        "SELinux",
+        "Perfetto",
+        "ftrace",
+        "Python"
       ]
     },
     {
-      "company": "SEITech Solutions",
-      "position": "Android Developer",
-      "location": "Cairo, Egypt", 
-      "startDate": "2021-01",
-      "endDate": "2022-02",
-      "duration": "1 year 2 months",
-      "description": "Specialized in automotive Android applications and embedded system integration",
-      "achievements": [
-        "Developed real-time vehicle diagnostic applications",
-        "Implemented OBD-II protocol integration with 99.9% accuracy",
-        "Created custom UI components for automotive displays",
-        "Optimized memory usage by 35% for resource-constrained environments",
-        "Delivered 8 production applications for automotive clients"
-      ],
-      "technologies": [
-        "Android SDK",
-        "Java",
-        "Kotlin",
-        "OBD-II",
-        "Bluetooth LE",
-        "SQLite",
-        "Material Design"
-      ]
-    },
-    {
-      "company": "APTIV",
-      "position": "Embedded Software Engineer",
+      "company": "Luxoft Egypt — BMW Group",
+      "position": "Senior Embedded C++ & AAOS Platform Bring-Up Engineer",
       "location": "Cairo, Egypt",
-      "startDate": "2020-06",
-      "endDate": "2020-12",
-      "duration": "7 months",
-      "description": "Focused on embedded Linux development and automotive system integration",
+      "startDate": "2026-02",
+      "endDate": "2026-07",
+      "duration": "6 months",
+      "description": "Engineered real-time C++20 ADAS localization software (Foresight) on BMW IDCEvo ECUs and led Qualcomm Snapdragon AAOS BSP bring-up, Linux drivers, and native Vehicle HAL integration.",
       "achievements": [
-        "Developed device drivers for automotive sensors",
-        "Implemented real-time data processing algorithms",
-        "Contributed to AUTOSAR-compliant software architecture",
-        "Achieved <5ms response time for safety-critical functions",
-        "Collaborated with international teams across 3 time zones"
+        "Developed deterministic multi-threaded C++20 spatial localization and graph search (Dijkstra, A*, NDS-DAL, SQLite) under sub-millisecond bounds",
+        "Engineered hermetic Bazel (Starlark + Remote Build Execution) CI toolchains reducing build times by ~65% with 94%+ GTest/GMock coverage",
+        "Executed Qualcomm Snapdragon board bring-up configuring Device Trees (.dts/.dtsi), pinmux (pinctrl), and kernel module dependencies",
+        "Built native C++ AIDL Vehicle HAL (VHAL) and zero-copy Binder / SOME/IP daemons confined by least-privilege SELinux policies"
       ],
       "technologies": [
-        "Embedded Linux",
-        "C/C++",
-        "Device Drivers",
+        "Modern C++20",
+        "AAOS",
+        "Qualcomm Snapdragon BSP",
+        "Vehicle HAL (VHAL)",
+        "AIDL",
+        "SOME/IP",
+        "Binder IPC",
+        "Bazel",
+        "GTest/GMock",
+        "Device Trees (.dts/.dtsi)",
+        "SELinux"
+      ]
+    },
+    {
+      "company": "Alignerr",
+      "position": "Senior C++ Performance & Systems Optimization Engineer (Contract, Part-Time)",
+      "location": "Remote",
+      "startDate": "2025-12",
+      "endDate": "2026-02",
+      "duration": "3 months",
+      "description": "Optimized high-throughput C++17/20 compute pipelines, concurrency primitives, and memory architectures on multi-core Linux systems.",
+      "achievements": [
+        "Eliminated thread contention and false sharing via cache-line alignment, SIMD vectorization, and lock-free std::atomic producer-consumer queues",
+        "Verified memory safety and race-free concurrency with Valgrind (Memcheck/Helgrind) and automated Python benchmarking harnesses"
+      ],
+      "technologies": [
+        "Modern C++17/20",
+        "Lock-Free Concurrency",
+        "SIMD",
+        "Cache-Line Alignment",
+        "Valgrind",
+        "Linux Performance Tuning",
+        "Python"
+      ]
+    },
+    {
+      "company": "VW Group (VW, Porsche) — via SEITech Solutions & T&S",
+      "position": "Senior AAOS BSP, Multi-Display (MUMD), Camera, Tuner/Audio & Edge AI Engineer",
+      "location": "Cairo, Egypt",
+      "startDate": "2025-01",
+      "endDate": "2025-12",
+      "duration": "1 year",
+      "description": "Led SeiDrive IVI multi-display AAOS platform integration, Qualcomm Snapdragon BSP bring-up, OS migration, BroadcastRadio/Audio HALs, V4L2 camera pipelines, and on-device AI bridging.",
+      "achievements": [
+        "Contributed to Qualcomm Snapdragon BSP bring-up (.dts/.dtsi, clock trees, regulators) and Android OS version migrations (Android 11 → 13 → 14/15)",
+        "Integrated Multi-User Multi-Display (MUMD), IBroadcastRadio Tuner HAL, CarAudioService / IAudioControl multi-zone routing, and RRO brand theming",
+        "Built zero-copy native C++ V4L2 (mmap/dmabuf) camera capture pipelines and low-latency JNI/NDK bridges for on-device TensorFlow Lite, OpenCV, and VOSK AI workloads",
+        "Passed full CTS/VTS Treble compliance validation rounds across production EV cockpit variants"
+      ],
+      "technologies": [
+        "AAOS / AOSP",
+        "Qualcomm Snapdragon BSP",
+        "MUMD Display",
+        "BroadcastRadio Tuner HAL",
+        "CarAudioService",
+        "V4L2 (mmap/dmabuf)",
+        "JNI/NDK",
+        "TensorFlow Lite",
+        "VOSK",
+        "OpenCV",
+        "RROs",
+        "CTS/VTS"
+      ]
+    },
+    {
+      "company": "HELLA — via SEITech Solutions",
+      "position": "Senior Embedded Automotive Radar & Cybersecurity Engineer",
+      "location": "Cairo, Egypt",
+      "startDate": "2024-01",
+      "endDate": "2025-01",
+      "duration": "1 year",
+      "description": "Delivered Gen5 77GHz radar embedded C/C++ communication, diagnostics, and cybersecurity software across Porsche, VW, Audi, Bentley, and Lamborghini platforms.",
+      "achievements": [
+        "Integrated Embedded C/C++ Automotive Ethernet, SOME/IP, CAN, and UDS/OBD-II diagnostic stacks for Gen5 77GHz radar ECUs",
+        "Implemented HSM secure boot/flash and AUTOSAR security layers (SecOC, CSM, CryIf, Crypto, IDPS) backed by Medini TARA and STRIDE threat modeling",
+        "Diagnosed intermittent SOME/IP discovery and timing anomalies with Vector CANoe, Wireshark, and Rational DOORS"
+      ],
+      "technologies": [
+        "Embedded C/C++",
+        "77GHz Radar",
         "AUTOSAR",
-        "Real-time Systems",
-        "Git",
-        "JIRA"
+        "Automotive Ethernet",
+        "SOME/IP",
+        "UDS/OBD-II",
+        "HSM",
+        "SecOC/CSM",
+        "Vector CANoe",
+        "Wireshark",
+        "DOORS"
+      ]
+    },
+    {
+      "company": "APTIV — via SEITech Solutions",
+      "position": "Embedded Software Engineer — RTOS, Camera Firmware & Bootloader (TI TDA3x)",
+      "location": "Cairo, Egypt",
+      "startDate": "2022-07",
+      "endDate": "2023-06",
+      "duration": "1 year",
+      "description": "Engineered real-time Driver Monitoring System (DMS) firmware, NIR camera diagnostics, and SWDL bootloader sequences on TI TDA3x ARM/DSP SoCs under TI Sys/Bios RTOS.",
+      "achievements": [
+        "Developed deterministic Embedded C/C++ firmware under TI Sys/Bios RTOS managing task scheduling, priority inheritance, mutexes, semaphores, and SWDL bootloaders",
+        "Implemented Near-Infrared (NIR) camera diagnostics, frame-freeze detection, and calibration interfaces",
+        "Debugged I2C bus lockups and register faults with Lauterbach Trace32 JTAG, oscilloscopes, logic analyzers, Coverity, and Python bench scripts"
+      ],
+      "technologies": [
+        "Embedded C/C++",
+        "TI TDA3x (ARM/DSP)",
+        "TI Sys/Bios RTOS",
+        "NIR Camera",
+        "SWDL Bootloader",
+        "Lauterbach Trace32 JTAG",
+        "Oscilloscope",
+        "Logic Analyzer",
+        "Coverity",
+        "Python"
+      ]
+    },
+    {
+      "company": "VW Group (Audi) & SEITech Solutions / T&S",
+      "position": "Embedded Linux Kernel Driver, AOSP BSP Engineer & Lead Technical Trainer",
+      "location": "Cairo, Egypt",
+      "startDate": "2021-07",
+      "endDate": "2026-02",
+      "duration": "4 years 7 months",
+      "description": "Built Linux kernel character drivers, native C++ AIDL HAL services, custom AOSP ROMs, Yocto Cluster Displays, NXP S32K344 cybersecurity stacks, and led 15-day automotive engineering bootcamps.",
+      "achievements": [
+        "Authored Linux kernel character device drivers (I2C, SPI, GPIO, ADS1115 ADC) and SELinux-hardened native C++ AIDL HALs (MotionSync & AutoControl HAL)",
+        "Built custom AOSP ROMs (U-Boot/LK, init.rc, Fastboot/Bash flashing) across Qualcomm RB3, Renesas R-Car, and Raspberry Pi 4",
+        "Configured NXP S32K344 Cortex-M7 AUTOSAR BSW, Crypto/SecOC, and HSM secure boot using EB Tresos and Lauterbach Trace32 JTAG",
+        "Designed and delivered 15-day hands-on technical bootcamps in AOSP BSP, Linux kernel drivers, V4L2, and Camera HAL"
+      ],
+      "technologies": [
+        "Linux Kernel Drivers",
+        "AOSP Custom ROMs",
+        "Yocto Project",
+        "U-Boot/LK",
+        "I2C/SPI/GPIO/ADC",
+        "Qt/QML/Wayland",
+        "Qualcomm RB3",
+        "Renesas R-Car",
+        "NXP S32K344",
+        "Raspberry Pi 4",
+        "SELinux"
       ]
     }
   ],
-  
+
   "education": [
     {
-      "institution": "Cairo University",
-      "degree": "Bachelor of Engineering",
-      "field": "Computer Engineering",
+      "institution": "Information Technology Institute (ITI), powered by EPITA France",
+      "degree": "Postgraduate Diploma",
+      "field": "AI & Machine Learning for Embedded Systems (9-Month Intensive Program)",
       "location": "Cairo, Egypt",
-      "startDate": "2016-09",
-      "endDate": "2020-06",
-      "gpa": "3.7/4.0",
-      "honors": "Magna Cum Laude",
+      "startDate": "2020-10",
+      "endDate": "2021-07",
+      "honors": "Top 7% Acceptance Rate (7,000+ applicants); Top 15% EPITA Kaggle Competitions",
       "relevantCourses": [
-        "Embedded Systems Design",
-        "Real-time Operating Systems",
-        "Computer Architecture",
-        "Software Engineering",
-        "Digital Signal Processing",
-        "Computer Networks"
+        "Embedded Deep Learning & Computer Vision",
+        "Machine Learning & Feature Engineering",
+        "Natural Language Processing & Transformers",
+        "Reinforcement Learning",
+        "Embedded Computing Architectures & Optimization"
+      ]
+    },
+    {
+      "institution": "Higher Technological Institute (HTI)",
+      "degree": "Bachelor of Science (B.Sc.)",
+      "field": "Mechatronics Engineering",
+      "location": "10th of Ramadan, Egypt",
+      "startDate": "2014-09",
+      "endDate": "2018-07",
+      "gpa": "3.18/4.0 (Very Good)",
+      "honors": "Graduation Project: Excellent (Grade A)",
+      "relevantCourses": [
+        "Embedded Systems & Microcontrollers",
+        "Control Systems & Robotics",
+        "Sensors, Actuators & Signal Processing",
+        "Real-Time Systems & Electronics"
       ],
       "projects": [
-        "Autonomous Vehicle Navigation System (Final Year Project)",
-        "Real-time Traffic Management System",
-        "IoT-based Vehicle Monitoring Platform"
+        "Automated Human-Free Petrol Refueling System (Graduation Project — Grade A)",
+        "Robocon Autonomous Robotics Competition Systems"
       ]
     }
   ],
-  
+
   "skills": {
     "programming": [
       {
-        "category": "Mobile Development",
+        "category": "Android Automotive (AAOS / AOSP)",
         "skills": [
-          { "name": "Android Automotive OS", "level": 95 },
-          { "name": "AOSP", "level": 90 },
-          { "name": "Kotlin", "level": 90 },
-          { "name": "Java", "level": 85 },
-          { "name": "Jetpack Compose", "level": 80 }
+          { "name": "Android Automotive OS (AAOS) & AOSP", "level": 96 },
+          { "name": "Binder IPC, AIDL / HIDL & CarService", "level": 94 },
+          { "name": "HALs (VHAL, BroadcastRadio, Audio, EVS/Camera)", "level": 94 },
+          { "name": "HMI/UX (SystemUI, Car Launcher, Activities, Kotlin)", "level": 92 },
+          { "name": "SELinux (.te), Treble/VNDK & CTS/VTS", "level": 92 }
         ]
       },
       {
-        "category": "Embedded Systems",
+        "category": "Embedded Linux, Kernel & BSP",
         "skills": [
-          { "name": "Embedded Linux", "level": 90 },
-          { "name": "C/C++", "level": 95 },
-          { "name": "Device Drivers", "level": 85 },
-          { "name": "Real-time Systems", "level": 88 },
-          { "name": "QNX RTOS", "level": 75 }
+          { "name": "Embedded Linux & Yocto Project", "level": 94 },
+          { "name": "Linux Kernel Drivers (I2C, SPI, GPIO, V4L2)", "level": 92 },
+          { "name": "SoC Bring-Up, Device Trees (.dts/.dtsi) & U-Boot", "level": 92 },
+          { "name": "Thermal/DVFS, ftrace, Perfetto & Trace32 JTAG", "level": 92 },
+          { "name": "RTOS (TI Sys/Bios, QNX Neutrino)", "level": 88 }
         ]
       },
       {
-        "category": "Automotive Technologies",
+        "category": "Systems & Application Languages",
         "skills": [
-          { "name": "CAN Bus", "level": 92 },
-          { "name": "Vehicle HAL", "level": 88 },
-          { "name": "OBD-II", "level": 85 },
-          { "name": "AUTOSAR", "level": 80 },
-          { "name": "UDS Protocol", "level": 78 }
+          { "name": "Modern C++ (14/17/20/23) & Embedded C", "level": 96 },
+          { "name": "Kotlin & Java (Android SDK / Jetpack)", "level": 92 },
+          { "name": "Python (AI/ML, HIL Automation, Benchmarking)", "level": 90 },
+          { "name": "Rust (Systems Tooling & Lock-Safe Queues)", "level": 82 },
+          { "name": "Bazel, CMake, Bash & CI/CD", "level": 90 }
         ]
       },
       {
-        "category": "Other Languages",
+        "category": "AI, LLMs, RAG & Edge Intelligence",
         "skills": [
-          { "name": "Python", "level": 80 },
-          { "name": "Rust", "level": 70 },
-          { "name": "JavaScript", "level": 75 },
-          { "name": "Shell Scripting", "level": 85 }
+          { "name": "LLMs, AI Agents & RAG (LangChain, Vector DBs)", "level": 90 },
+          { "name": "PyTorch (YOLOv8, Swin Transformer, PPO RL)", "level": 88 },
+          { "name": "On-Device Edge AI (TensorFlow Lite, VOSK, OpenCV)", "level": 90 },
+          { "name": "AWS Machine Learning Specialty & MLOps", "level": 86 }
         ]
       }
     ],
     "tools": [
-      "Android Studio",
-      "Git/Gerrit",
-      "JIRA/Confluence",
-      "Jenkins CI/CD",
-      "Docker",
-      "Yocto Project",
-      "Buildroot",
-      "GDB Debugger",
-      "Oscilloscope",
-      "CAN Analyzer"
+      "Lauterbach Trace32 JTAG",
+      "Perfetto & Systrace",
+      "ftrace & Valgrind",
+      "Bazel & CMake",
+      "Yocto & BitBake",
+      "Android Studio & AOSP Soong",
+      "Vector CANoe & Wireshark",
+      "EB Tresos & S32 Design Studio",
+      "Coverity & Rational DOORS",
+      "Oscilloscopes & Logic Analyzers",
+      "Docker & Git/Gerrit",
+      "GoogleTest & GMock"
     ],
     "soft": [
-      "Team Leadership",
-      "Project Management",
-      "Technical Documentation",
-      "Code Review",
-      "Mentoring",
-      "Cross-functional Collaboration",
-      "Problem Solving",
-      "Agile/Scrum"
+      "Technical Architecture & System Design",
+      "Cross-Functional Team Leadership",
+      "Technical Training & Bootcamp Instruction",
+      "Code Review & Mentoring",
+      "Root-Cause Analysis (RCA)",
+      "Distributed Cross-Timezone Collaboration"
     ]
   },
-  
+
   "certifications": [
     {
-      "name": "Android Automotive OS Certification",
-      "issuer": "Google",
-      "date": "2023-08",
-      "credentialId": "AAO-2023-AH-001",
-      "description": "Advanced certification in Android Automotive OS development and integration"
+      "name": "AWS Certified Machine Learning – Specialty",
+      "issuer": "Amazon Web Services (AWS)",
+      "date": "2024",
+      "url": "https://www.credly.com/badges/8eeceddf-5728-43ab-8e7a-4a772a00373b"
     },
     {
-      "name": "ISO 26262 Functional Safety",
-      "issuer": "TÜV SÜD",
-      "date": "2023-03",
-      "credentialId": "FS-26262-2023-045",
-      "description": "Certification in automotive functional safety standards and implementation"
+      "name": "QNX Realtime Programming for the QNX OS",
+      "issuer": "BlackBerry QNX",
+      "date": "2024",
+      "url": "https://learning.qnx.com/qnx/certificates/NJmBperrENXk8xvd"
     },
     {
-      "name": "Embedded Linux Development",
-      "issuer": "Linux Foundation",
-      "date": "2022-11",
-      "credentialId": "LF-ELD-2022-892",
-      "description": "Professional certification in embedded Linux system development"
+      "name": "Self-Driving Cars Specialization",
+      "issuer": "University of Toronto / Coursera",
+      "date": "2023",
+      "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/BCPCWUSZXSV9"
+    },
+    {
+      "name": "Google Cybersecurity Specialization",
+      "issuer": "Google / Coursera",
+      "date": "2024",
+      "url": "https://www.coursera.org/account/accomplishments/specialization/J9K7IBQGWXBH"
+    },
+    {
+      "name": "System Design and Architecture",
+      "issuer": "Manara Tech",
+      "date": "2025",
+      "url": "https://app.manara.tech/certificate/1760470801-D8D114375C3BD94F"
+    },
+    {
+      "name": "Android OS Internals / AOSP Automotive ROM & Embedded Linux Diploma",
+      "issuer": "Udemy / Technical Diplomas",
+      "date": "2023",
+      "url": "https://www.udemy.com/certificate/UC-0757ff22-9848-45b7-8abc-0cccb1cbf123/"
     }
   ],
-  
-  "projects": [
-    {
-      "name": "AutoDash Pro",
-      "type": "Production System",
-      "duration": "6 months",
-      "team": "5 developers",
-      "description": "Real-time vehicle dashboard with advanced CAN bus integration",
-      "technologies": ["Android Automotive", "Kotlin", "CAN Bus", "Vehicle HAL"],
-      "achievements": [
-        "Deployed in 25,000+ vehicles",
-        "60fps UI performance",
-        "Sub-150MB memory usage",
-        "1000+ CAN messages/second processing"
-      ]
-    },
-    {
-      "name": "AutoIVI Pro",
-      "type": "Infotainment System",
-      "duration": "8 months", 
-      "team": "8 developers",
-      "description": "Complete in-vehicle infotainment system with multi-zone audio",
-      "technologies": ["AOSP", "C++", "Audio HAL", "Navigation APIs"],
-      "achievements": [
-        "4-zone audio system",
-        "Real-time navigation",
-        "Voice command integration",
-        "Production deployment in luxury vehicles"
-      ]
-    },
-    {
-      "name": "CustomTabletOS",
-      "type": "Custom OS",
-      "duration": "4 months",
-      "team": "3 developers", 
-      "description": "AOSP-based tablet operating system for automotive applications",
-      "technologies": ["AOSP", "Linux Kernel", "Custom Framework"],
-      "achievements": [
-        "15-second boot time",
-        "Custom automotive UI",
-        "Hardware-specific optimizations",
-        "OTA update system"
-      ]
-    }
-  ],
-  
-  "achievements": [
-    {
-      "title": "Production Deployment Excellence",
-      "description": "Successfully deployed automotive software in 100,000+ vehicles worldwide",
-      "year": "2024"
-    },
-    {
-      "title": "Performance Optimization Award",
-      "description": "Achieved 40% performance improvement in AOSP builds at HELLA-Forvia",
-      "year": "2023"
-    },
-    {
-      "title": "Innovation in Automotive Software",
-      "description": "Developed industry-first real-time CAN bus processing solution",
-      "year": "2023"
-    },
-    {
-      "title": "Team Leadership Recognition",
-      "description": "Led successful delivery of 5 major automotive projects",
-      "year": "2022"
-    }
-  ],
-  
+
   "languages": [
-    {
-      "language": "Arabic",
-      "proficiency": "Native"
-    },
-    {
-      "language": "English", 
-      "proficiency": "Fluent"
-    }
+    { "language": "Arabic", "proficiency": "Native (C2)" },
+    { "language": "English", "proficiency": "Professional Working Proficiency (C1)" },
+    { "language": "German", "proficiency": "Elementary (A2)" }
   ],
-  
+
   "interests": [
-    "Autonomous Vehicles",
-    "IoT and Connected Cars",
-    "Artificial Intelligence",
-    "Open Source Contribution",
-    "Technology Podcasting",
-    "Embedded Systems Innovation",
-    "Automotive Industry Trends"
+    "Android Automotive OS & Software-Defined Vehicles",
+    "Linux Kernel & Multi-SoC Bring-Up",
+    "Edge AI, LLMs & Autonomous AI Agents",
+    "Rust Systems Programming",
+    "Open Source & Technical Mentorship"
   ],
-  
-  "publications": [
-    {
-      "title": "Optimizing Android Automotive OS for Real-time Performance",
-      "type": "Technical Blog Post",
-      "date": "2024-01",
-      "url": "#",
-      "description": "Deep dive into AOSP optimization techniques for automotive applications"
-    },
-    {
-      "title": "CAN Bus Integration Patterns in Modern Vehicles",
-      "type": "Industry Article",
-      "date": "2023-09",
-      "url": "#",
-      "description": "Best practices for vehicle communication protocol implementation"
-    }
-  ],
-  
-  "references": "Available upon request",
-  
-  "lastUpdated": "2024-12-15"
-} 
+
+  "references": "11+ verified recommendations available on LinkedIn",
+  "lastUpdated": "2026-12-04"
+}

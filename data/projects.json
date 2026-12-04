@@ -1,12 +1,228 @@
 {
   "featured": [
     {
+      "id": "vw-aaos-ivi-evs",
+      "title": "Next-Gen AAOS IVI Platform — Custom SystemUI, Car Launcher & 60fps EVS",
+      "role": "Senior Android Automotive Engineer (Luxoft Spain / VW Group)",
+      "description": "Architected core Android Automotive OS (AAOS) IVI components including custom SystemUI, modular multi-display Car Launcher, CarUxRestrictions safety enforcement, and zero-copy 60fps Automotive EVS surround/rear-view camera preview pipelines.",
+      "category": "automotive",
+      "technologies": [
+        "Android Automotive OS",
+        "AAOS",
+        "AOSP",
+        "Kotlin",
+        "Modern C++20",
+        "Binder IPC",
+        "AIDL",
+        "Automotive EVS",
+        "Camera HAL",
+        "CarUxRestrictions",
+        "Perfetto"
+      ],
+      "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&h=600&fit=crop&crop=center",
+      "github": "https://github.com/AbdullahAbdelhakeem6484",
+      "demo": null,
+      "youtube": "https://www.youtube.com/@abdullahabdelhakeem2092/playlists",
+      "linkedin": "https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/",
+      "status": "featured",
+      "year": "2026",
+      "impact": "Delivered deterministic 60fps zero-copy Automotive EVS camera preview and jank-free multi-display SystemUI/Car Launcher for next-generation VW Group EV cockpits.",
+      "features": [
+        "Custom AAOS SystemUI (status bar, heads-up notifications, quick media & tuner controls)",
+        "Modular multi-display Car Launcher with Android Activities, TaskView & MVI/MVVM Jetpack StateFlow",
+        "Zero-copy Automotive EVS rear/surround camera preview over AIDL Camera HAL & SurfaceFlinger",
+        "Dynamic CarUxRestrictions safety enforcement & CarPropertyManager/CarPowerManager integration"
+      ],
+      "challenges": [
+        "Maintaining bounded 60fps camera preview latency from early bootloader handoff",
+        "Eliminating Binder IPC bottlenecks and UI jank under heavy multi-display cockpit workloads"
+      ],
+      "results": [
+        "Deterministic 60fps rendering validated with Perfetto, Systrace & Android Studio Profiler",
+        "Production-hardened Clean Architecture & SOLID modular framework components"
+      ]
+    },
+    {
+      "id": "porsche-kernel-thermal-bsp",
+      "title": "AAOS Linux Kernel Thermal/DVFS Control, Native Binder Services & SELinux",
+      "role": "Senior Embedded Linux & AOSP Platform Engineer (Luxoft Spain / Porsche)",
+      "description": "Designed closed-loop Linux kernel thermal and power mitigation algorithms coordinating thermal governors, CPU/GPU DVFS, Android Thermal HAL (AIDL), lmkd memory management, SELinux policy hardening, and automated Python/Bash soak testing.",
+      "category": "embedded",
+      "technologies": [
+        "Embedded Linux",
+        "Linux Kernel",
+        "AOSP",
+        "AAOS",
+        "C++20",
+        "AIDL",
+        "Binder IPC",
+        "Thermal/DVFS",
+        "SELinux",
+        "Perfetto",
+        "ftrace",
+        "Python"
+      ],
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=600&fit=crop&crop=center",
+      "github": "https://github.com/AbdullahAbdelhakeem6484",
+      "demo": null,
+      "youtube": "https://www.youtube.com/@abdullahabdelhakeem2092/playlists",
+      "linkedin": "https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/",
+      "status": "featured",
+      "year": "2026",
+      "impact": "Maintained strict <43°C SoC skin temperature compliance under sustained cockpit compute/camera loads while eliminating kernel races and OOM kills.",
+      "features": [
+        "Closed-loop kernel thermal governors (step_wise, power_allocator) coordinated with CPU/GPU DVFS & Thermal HAL",
+        "Custom C++ Binder/AIDL native diagnostic services with least-privilege SELinux (.te) sandboxing",
+        "lmkd & ActivityManagerService (onTrimMemory) tuning for sustained peak workloads",
+        "Automated Python & Bash thermal/camera/audio soak-test and telemetry logging harnesses"
+      ],
+      "challenges": [
+        "Balancing aggressive thermal throttling against smooth 60fps cockpit responsiveness",
+        "Root-causing intermittent kernel panics, driver races, and native tombstone crashes"
+      ],
+      "results": [
+        "<43°C sustained skin temperature compliance across stress soak profiles",
+        "Resolved critical kernel/IPC race conditions via ftrace, Perfetto & tombstone triage"
+      ]
+    },
+    {
+      "id": "bmw-foresight-adas-vhal",
+      "title": "Foresight — Real-Time C++20 ADAS Localization, Bazel RBE & Qualcomm VHAL",
+      "role": "Senior Embedded C++ & AAOS Bring-Up Engineer (Luxoft Egypt / BMW Group)",
+      "description": "Engineered real-time multi-threaded C++20 spatial localization (Dijkstra/A*, NDS-DAL, SQLite) on BMW IDCEvo ECUs, hermetic Bazel Starlark/RBE CI pipelines, and Qualcomm Snapdragon AAOS BSP bring-up with native C++ Vehicle HAL (VHAL).",
+      "category": "automotive",
+      "technologies": [
+        "Modern C++20",
+        "AAOS",
+        "AOSP",
+        "Vehicle HAL (VHAL)",
+        "Qualcomm Snapdragon BSP",
+        "Linux Kernel",
+        "Device Trees",
+        "SOME/IP",
+        "Binder IPC",
+        "Bazel",
+        "GoogleTest"
+      ],
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=600&fit=crop&crop=center",
+      "github": "https://github.com/AbdullahAbdelhakeem6484",
+      "demo": null,
+      "youtube": "https://www.youtube.com/@abdullahabdelhakeem2092/playlists",
+      "linkedin": "https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/",
+      "status": "featured",
+      "year": "2026",
+      "impact": "Cut CI build feedback times by ~65% with hermetic Bazel RBE, achieved 94%+ GTest/GMock coverage, and delivered sub-millisecond ADAS localization.",
+      "features": [
+        "Multi-threaded C++20 spatial graph search & predictive map matching (Dijkstra, A*, NDS-DAL, SQLite)",
+        "Hermetic Bazel (Starlark + Remote Build Execution) & CMake build pipelines with 94%+ GTest/GMock coverage",
+        "Qualcomm Snapdragon SoC board bring-up (.dts/.dtsi, pinctrl, kernel modules)",
+        "Native C++ AIDL Vehicle HAL (VHAL) and zero-copy Binder / SOME/IP daemons"
+      ],
+      "challenges": [
+        "Enforcing strict sub-millisecond deterministic bounds in concurrent C++20 spatial algorithms",
+        "Coordinating cross-layer hardware bring-up from Device Tree to Android Framework VHAL"
+      ],
+      "results": [
+        "~65% faster CI build cycles via Bazel remote caching & execution",
+        "94%+ unit & integration test coverage with zero race conditions"
+      ]
+    },
+    {
+      "id": "aaos-broadcastradio-tuner",
+      "title": "AAOS BroadcastRadio Tuner Stack & Hybrid DAB/FM Continuity",
+      "role": "Senior AAOS HAL, Middleware & HMI Architect",
+      "description": "Full-stack Android Automotive BroadcastRadio Tuner architecture spanning Linux BSP I2C/SPI/I2S RF tuner interfaces, native C++ IBroadcastRadio.aidl HAL, FM-to-DAB service following, CarAudioService/IAudioControl focus & ducking, and Kotlin MVI Tuner HMI.",
+      "category": "android",
+      "technologies": [
+        "Android Automotive OS",
+        "AAOS",
+        "AOSP",
+        "BroadcastRadio HAL",
+        "IBroadcastRadio.aidl",
+        "CarAudioService",
+        "Binder IPC",
+        "Kotlin",
+        "C++17/20",
+        "SELinux",
+        "Embedded Linux"
+      ],
+      "image": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&h=600&fit=crop&crop=center",
+      "github": "https://github.com/AbdullahAbdelhakeem6484",
+      "demo": null,
+      "youtube": "https://www.youtube.com/@abdullahabdelhakeem2092/playlists",
+      "linkedin": "https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/",
+      "status": "completed",
+      "year": "2025-2026",
+      "impact": "Unified AM/FM/DAB/HD Radio tuner bring-up from BSP hardware drivers to Car Launcher quick-tuner widgets validated against VtsHalBroadcastradio suites.",
+      "features": [
+        "Native C++ IBroadcastRadio.aidl & ITunerSession HAL supporting AM/FM/DAB/HD step, scan & program list caching",
+        "Seamless FM-to-DAB service following, RDS/TA announcements & MediaBrowserService metadata sync",
+        "CarAudioService / IAudioControl multi-zone audio focus & dynamic navigation chime ducking",
+        "CarUxRestrictions-compliant Kotlin MVI Tuner HMI & Car Launcher TaskView widget"
+      ],
+      "challenges": [
+        "Minimizing station-switch & FM/DAB handover audio glitch latency",
+        "Hardening vendor tuner daemons with strict SELinux (.te) policies while passing VTS"
+      ],
+      "results": [
+        "Full VtsHalBroadcastradioTargetTest compliance & automated Python/ADB handover soak testing",
+        "Modular platform architecture reusable across OEM RRO cockpit themes"
+      ]
+    },
+    {
+      "id": "autoagent-rust-rl-rag",
+      "title": "AutoAgent — Rust + PyTorch PPO RL & RAG Automotive Diagnostic AI Agent",
+      "role": "Lead Embedded AI & Systems Architect",
+      "description": "Autonomous connected-vehicle fault diagnostic and warning engine combining a high-throughput lock-safe Rust CAN telemetry queue with PyTorch PPO reinforcement learning and LangChain/RAG LLM diagnostic reasoning.",
+      "category": "ai",
+      "technologies": [
+        "Rust",
+        "Python",
+        "PyTorch",
+        "LLM",
+        "AI Agents",
+        "LangChain",
+        "RAG",
+        "SocketCAN",
+        "Embedded Linux",
+        "AAOS"
+      ],
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop&crop=center",
+      "github": "https://github.com/AbdullahAbdelhakeem6484",
+      "demo": null,
+      "youtube": "https://www.youtube.com/@abdullahabdelhakeem2092/playlists",
+      "linkedin": "https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/",
+      "status": "completed",
+      "year": "2024-2026",
+      "impact": "Bridged deterministic Rust systems telemetry with autonomous LLM/RAG diagnostic agents and PyTorch RL policies for real-time automotive anomaly analysis.",
+      "features": [
+        "Lock-safe, zero-allocation Rust CAN/telemetry log ingestion queue",
+        "PyTorch Proximal Policy Optimization (PPO) RL warning & triage recommendation engine",
+        "LangChain + RAG vector retrieval over automotive DTCs, UDS specs & service manuals",
+        "Automated scenario evaluation & AAOS diagnostic client integration"
+      ],
+      "challenges": [
+        "Ensuring bounded memory and deterministic ingestion in live CAN fault bursts",
+        "Grounding LLM diagnostic recommendations strictly on verified DTC/UDS technical evidence"
+      ],
+      "results": [
+        "High-throughput deterministic Rust telemetry layer with zero memory safety faults",
+        "Actionable natural-language root-cause diagnostics for automotive engineers"
+      ]
+    },
+    {
       "id": "autodash-pro",
       "title": "AutoDash Pro",
       "role": "Lead Android Developer",
       "description": "Real-time vehicle dashboard application with CAN bus integration, featuring live telemetry display, performance metrics, and automotive-grade UI design.",
       "category": "automotive",
-      "technologies": ["Android Automotive OS", "Kotlin", "CAN Bus", "Vehicle Property Manager", "Jetpack Compose"],
+      "technologies": [
+        "Android Automotive OS",
+        "Kotlin",
+        "CAN Bus",
+        "Vehicle Property Manager",
+        "Jetpack Compose"
+      ],
       "image": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/Automotive_Android_Portfolio/tree/main/projects/autodash-pro",
       "demo": null,
@@ -41,7 +257,13 @@
       "role": "Senior IVI Developer",
       "description": "Comprehensive In-Vehicle Infotainment system with navigation, multi-zone audio management, and vehicle integration capabilities.",
       "category": "automotive",
-      "technologies": ["Android Automotive OS", "Google Maps SDK", "ExoPlayer", "Vehicle HAL", "Speech Recognition"],
+      "technologies": [
+        "Android Automotive OS",
+        "Google Maps SDK",
+        "ExoPlayer",
+        "Vehicle HAL",
+        "Speech Recognition"
+      ],
       "image": "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/Automotive_Android_Portfolio/tree/main/projects/automotive-ivi-system",
       "demo": null,
@@ -76,7 +298,13 @@
       "role": "AOSP Platform Engineer",
       "description": "AOSP-based locked-down operating system for educational and commercial tablet deployments with kiosk mode and centralized management.",
       "category": "android",
-      "technologies": ["AOSP Android 14", "Custom Device Trees", "Device Policy Manager", "Kotlin", "Administrative Portal"],
+      "technologies": [
+        "AOSP Android 14",
+        "Custom Device Trees",
+        "Device Policy Manager",
+        "Kotlin",
+        "Administrative Portal"
+      ],
       "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800&h=600&fit=crop&crop=center&v=2024",
       "github": "https://github.com/abdullah6484/Automotive_Android_Portfolio/tree/main/projects/aosp-custom-rom",
       "demo": null,
@@ -111,7 +339,14 @@
       "role": "Diagnostic Systems Developer",
       "description": "Professional automotive diagnostic suite supporting OBD-II and UDS protocols with real-time monitoring and advanced troubleshooting capabilities.",
       "category": "automotive",
-      "technologies": ["Java", "CAN Bus", "OBD-II", "UDS Protocol", "Real-time Processing", "SQLite"],
+      "technologies": [
+        "Java",
+        "CAN Bus",
+        "OBD-II",
+        "UDS Protocol",
+        "Real-time Processing",
+        "SQLite"
+      ],
       "image": "https://images.unsplash.com/photo-1542744094-3a31f272c490?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/Automotive_Android_Portfolio/tree/main/projects/canbridge-diagnostics",
       "demo": null,
@@ -146,7 +381,14 @@
       "role": "Cybersecurity Engineer",
       "description": "Enterprise automotive security platform with HSM integration, fleet monitoring, and comprehensive cybersecurity for connected vehicles.",
       "category": "automotive",
-      "technologies": ["Java", "HSM Integration", "Fleet Management", "Cybersecurity", "Real-time Monitoring", "REST APIs"],
+      "technologies": [
+        "Java",
+        "HSM Integration",
+        "Fleet Management",
+        "Cybersecurity",
+        "Real-time Monitoring",
+        "REST APIs"
+      ],
       "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/Automotive_Android_Portfolio/tree/main/projects/securefleet-manager",
       "demo": null,
@@ -181,7 +423,14 @@
       "role": "Platform Architect",
       "description": "Custom AOSP automotive build optimized for performance, safety, and real-time operation with kernel-level optimizations.",
       "category": "embedded",
-      "technologies": ["AOSP", "Linux Kernel", "Real-time Optimization", "Custom HAL", "Performance Tuning", "Safety Systems"],
+      "technologies": [
+        "AOSP",
+        "Linux Kernel",
+        "Real-time Optimization",
+        "Custom HAL",
+        "Performance Tuning",
+        "Safety Systems"
+      ],
       "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/Automotive_Android_Portfolio/tree/main/projects/vehicleos-aosp",
       "demo": null,
@@ -209,22 +458,28 @@
         "Safety-certified for automotive use",
         "Successfully deployed in prototype vehicles"
       ]
-    }
-    ,
+    },
     {
       "id": "seidrive-ivi",
       "title": "SeiDrive IVI – Multi-Display Infotainment Platform",
       "role": "Lead Android Developer",
       "description": "Advanced multi-display infotainment system featuring synchronized content across multiple screens with seamless vehicle integration.",
       "category": "automotive",
-      "technologies": ["Android Automotive OS", "Kotlin", "Multi-Display API", "Vehicle HAL", "AIDL", "C++"],
+      "technologies": [
+        "Android Automotive OS",
+        "Kotlin",
+        "Multi-Display API",
+        "Vehicle HAL",
+        "AIDL",
+        "C++"
+      ],
       "image": "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/seidrive-ivi",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=seidrive-demo",
       "linkedin": "https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/",
       "status": "completed",
-      "year": "2024",
+      "year": "2025",
       "impact": "Successfully deployed in prototype vehicles with 30% improved user engagement across multiple display zones.",
       "features": [
         "Multi-display synchronization across 3+ screens",
@@ -252,7 +507,14 @@
       "role": "Embedded Systems Engineer",
       "description": "High-performance embedded IVI cluster system with real-time vehicle data display and advanced driver information system.",
       "category": "automotive",
-      "technologies": ["Embedded Linux", "C++", "Qt/QML", "CAN Bus", "Real-time Systems", "Vehicle Diagnostics"],
+      "technologies": [
+        "Embedded Linux",
+        "C++",
+        "Qt/QML",
+        "CAN Bus",
+        "Real-time Systems",
+        "Vehicle Diagnostics"
+      ],
       "image": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&h=600&fit=crop&crop=center&v=2024",
       "github": "https://github.com/abdullah6484/autocore-dashboard",
       "demo": null,
@@ -287,7 +549,14 @@
       "role": "Senior Android Developer",
       "description": "Intelligent safety-focused dashboard with predictive alerts, driver monitoring integration, and advanced safety analytics.",
       "category": "automotive",
-      "technologies": ["Android Automotive OS", "Kotlin", "ML Kit", "TensorFlow Lite", "CAN Bus", "ADAS Integration"],
+      "technologies": [
+        "Android Automotive OS",
+        "Kotlin",
+        "ML Kit",
+        "TensorFlow Lite",
+        "CAN Bus",
+        "ADAS Integration"
+      ],
       "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop&crop=center&v=2024",
       "github": "https://github.com/abdullah6484/drivesense-ivi",
       "demo": null,
@@ -322,14 +591,22 @@
       "role": "Android Framework Engineer",
       "description": "Custom native service framework for seamless integration between Android and vehicle native systems with optimized IPC.",
       "category": "embedded",
-      "technologies": ["AOSP", "C++", "JNI", "AIDL", "Binder IPC", "Vehicle HAL", "Native Services"],
+      "technologies": [
+        "AOSP",
+        "C++",
+        "JNI",
+        "AIDL",
+        "Binder IPC",
+        "Vehicle HAL",
+        "Native Services"
+      ],
       "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/motionsync-ivi",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=motionsync-demo",
       "linkedin": "https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/",
       "status": "completed",
-      "year": "2024",
+      "year": "2021-2022",
       "impact": "Achieved 70% reduction in IPC latency and enabled seamless native-to-Android communication.",
       "features": [
         "Custom native service framework",
@@ -357,14 +634,22 @@
       "role": "Embedded Systems Developer",
       "description": "Custom hardware abstraction layer for GPIO control, sensor integration, and low-level hardware management in automotive systems.",
       "category": "embedded",
-      "technologies": ["C/C++", "Linux Kernel", "Device Drivers", "GPIO", "I2C", "SPI", "AUTOSAR"],
+      "technologies": [
+        "C/C++",
+        "Linux Kernel",
+        "Device Drivers",
+        "GPIO",
+        "I2C",
+        "SPI",
+        "AUTOSAR"
+      ],
       "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/autocontrol-hal",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=autocontrol-demo",
       "linkedin": "https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/",
       "status": "completed",
-      "year": "2024",
+      "year": "2021-2022",
       "impact": "Enabled direct hardware control with <1ms latency for safety-critical automotive operations.",
       "features": [
         "Custom Linux device drivers",
@@ -392,7 +677,14 @@
       "role": "Computer Vision Engineer",
       "description": "Intelligent camera integration system with smart lighting control, surround view, and advanced image processing capabilities.",
       "category": "automotive",
-      "technologies": ["Android Automotive OS", "OpenCV", "Camera2 API", "C++", "Image Processing", "Vehicle Networks"],
+      "technologies": [
+        "Android Automotive OS",
+        "OpenCV",
+        "Camera2 API",
+        "C++",
+        "Image Processing",
+        "Vehicle Networks"
+      ],
       "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/visiondrive-ivi",
       "demo": null,
@@ -427,7 +719,14 @@
       "role": "AOSP Platform Engineer",
       "description": "Enterprise-grade custom AOSP build with advanced security features, performance optimizations, and automotive-specific customizations.",
       "category": "android",
-      "technologies": ["AOSP Android 14", "Linux Kernel", "SELinux", "Custom Boot", "Device Trees", "Performance Tuning"],
+      "technologies": [
+        "AOSP Android 14",
+        "Linux Kernel",
+        "SELinux",
+        "Custom Boot",
+        "Device Trees",
+        "Performance Tuning"
+      ],
       "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&h=600&fit=crop&crop=center&v=2024",
       "github": "https://github.com/abdullah6484/aosp-custom-rom-advanced",
       "demo": null,
@@ -462,14 +761,20 @@
       "role": "Technical Trainer & Curriculum Developer",
       "description": "Comprehensive training program covering embedded Android development, AOSP customization, and automotive software engineering.",
       "category": "android",
-      "technologies": ["AOSP", "Android Automotive", "Embedded Linux", "Training Development", "Technical Documentation"],
+      "technologies": [
+        "AOSP",
+        "Android Automotive",
+        "Embedded Linux",
+        "Training Development",
+        "Technical Documentation"
+      ],
       "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/seitech-training",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=seitech-training",
       "linkedin": "https://linkedin.com/company/seitech",
       "status": "completed",
-      "year": "2024-2025",
+      "year": "2021-2026",
       "impact": "Trained 200+ engineers in embedded Android and AOSP development with 95% satisfaction rating.",
       "features": [
         "Comprehensive AOSP curriculum",
@@ -497,14 +802,21 @@
       "role": "Automotive Software Engineer",
       "description": "Next-generation radar system integration for Porsche vehicles with advanced sensor fusion and ADAS capabilities.",
       "category": "automotive",
-      "technologies": ["AUTOSAR", "C++", "Radar Systems", "Sensor Fusion", "CAN Bus", "Vehicle Diagnostics"],
+      "technologies": [
+        "AUTOSAR",
+        "C++",
+        "Radar Systems",
+        "Sensor Fusion",
+        "CAN Bus",
+        "Vehicle Diagnostics"
+      ],
       "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&h=600&fit=crop&crop=center",
       "github": null,
       "demo": null,
       "youtube": "https://youtube.com/watch?v=radar-porsche-demo",
       "linkedin": "https://linkedin.com/company/aptiv",
       "status": "completed",
-      "year": "2024",
+      "year": "2024-2025",
       "impact": "Successfully integrated Gen5 radar systems in Porsche vehicles, enhancing ADAS performance by 40%.",
       "features": [
         "Gen5 radar system integration",
@@ -532,14 +844,21 @@
       "role": "Embedded Software Engineer",
       "description": "Radar system deployment for Volkswagen platforms VW02 and VW04 with platform-specific optimizations and safety features.",
       "category": "automotive",
-      "technologies": ["AUTOSAR", "C", "Embedded Systems", "Radar Processing", "Vehicle Networks", "ISO 26262"],
+      "technologies": [
+        "AUTOSAR",
+        "C",
+        "Embedded Systems",
+        "Radar Processing",
+        "Vehicle Networks",
+        "ISO 26262"
+      ],
       "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&h=600&fit=crop&crop=center&v=2024",
       "github": null,
       "demo": null,
       "youtube": "https://youtube.com/watch?v=radar-vw-demo",
       "linkedin": "https://linkedin.com/company/aptiv",
       "status": "completed",
-      "year": "2024",
+      "year": "2024-2025",
       "impact": "Deployed radar systems across VW platforms affecting 50,000+ vehicles with enhanced safety features.",
       "features": [
         "Multi-platform radar integration",
@@ -567,7 +886,15 @@
       "role": "Bootloader Engineer",
       "description": "Custom bootloader development for DMS with secure boot, OTA capabilities, and safety-critical system initialization.",
       "category": "embedded",
-      "technologies": ["AUTOSAR", "C", "Secure Boot", "Flash Memory", "Bootloader", "UDS Protocol", "CAN"],
+      "technologies": [
+        "AUTOSAR",
+        "C",
+        "Secure Boot",
+        "Flash Memory",
+        "Bootloader",
+        "UDS Protocol",
+        "CAN"
+      ],
       "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop&crop=center",
       "github": null,
       "demo": null,
@@ -602,7 +929,14 @@
       "role": "Application Software Engineer",
       "description": "DMS application development with computer vision for driver attention monitoring, drowsiness detection, and safety alerts.",
       "category": "automotive",
-      "technologies": ["C++", "OpenCV", "Computer Vision", "Machine Learning", "CAN Bus", "AUTOSAR"],
+      "technologies": [
+        "C++",
+        "OpenCV",
+        "Computer Vision",
+        "Machine Learning",
+        "CAN Bus",
+        "AUTOSAR"
+      ],
       "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&h=600&fit=crop&crop=center",
       "github": null,
       "demo": null,
@@ -637,14 +971,21 @@
       "role": "Safety Systems Engineer",
       "description": "In-cabin monitoring system for child and pet safety detection with temperature monitoring and emergency alert capabilities.",
       "category": "automotive",
-      "technologies": ["Computer Vision", "C++", "Thermal Sensors", "ML Detection", "Vehicle Networks", "Safety Systems"],
+      "technologies": [
+        "Computer Vision",
+        "C++",
+        "Thermal Sensors",
+        "ML Detection",
+        "Vehicle Networks",
+        "Safety Systems"
+      ],
       "image": "https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?w=800&h=600&fit=crop&crop=center",
       "github": null,
       "demo": null,
       "youtube": "https://youtube.com/watch?v=icg-demo",
       "linkedin": "https://linkedin.com/company/aptiv",
       "status": "completed",
-      "year": "2024",
+      "year": "2023-2024",
       "impact": "Enhanced in-cabin safety with 95% detection accuracy for occupants and prevented potential emergencies.",
       "features": [
         "Child and pet presence detection",
@@ -672,7 +1013,14 @@
       "role": "UI/UX Engineer",
       "description": "Modern digital instrument cluster with customizable layouts, real-time vehicle data visualization, and driver-centric design.",
       "category": "automotive",
-      "technologies": ["Qt/QML", "C++", "OpenGL", "Vehicle HAL", "CAN Bus", "Graphics Optimization"],
+      "technologies": [
+        "Qt/QML",
+        "C++",
+        "OpenGL",
+        "Vehicle HAL",
+        "CAN Bus",
+        "Graphics Optimization"
+      ],
       "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/cluster-display",
       "demo": null,
@@ -707,7 +1055,15 @@
       "role": "Cybersecurity Engineer",
       "description": "Comprehensive automotive cybersecurity solution with intrusion detection, secure communication, and ISO 21434 compliance.",
       "category": "automotive",
-      "technologies": ["C/C++", "Cryptography", "Secure Boot", "IDS/IPS", "ISO 21434", "PKI", "Network Security"],
+      "technologies": [
+        "C/C++",
+        "Cryptography",
+        "Secure Boot",
+        "IDS/IPS",
+        "ISO 21434",
+        "PKI",
+        "Network Security"
+      ],
       "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&h=600&fit=crop&crop=center",
       "github": null,
       "demo": null,
@@ -742,7 +1098,15 @@
       "role": "Full Stack Developer & Platform Architect",
       "description": "Internal learning management system for technical training, knowledge sharing, and skill development within the organization.",
       "category": "android",
-      "technologies": ["React", "Node.js", "MongoDB", "REST APIs", "Docker", "AWS", "Video Streaming"],
+      "technologies": [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "REST APIs",
+        "Docker",
+        "AWS",
+        "Video Streaming"
+      ],
       "image": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/seihub",
       "demo": null,
@@ -777,7 +1141,15 @@
       "role": "AI/ML Engineer",
       "description": "Experimental platform for large language models with prompt engineering, fine-tuning capabilities, and token-level analysis for custom text generation.",
       "category": "ai",
-      "technologies": ["PyTorch", "HuggingFace Transformers", "LangChain", "Python", "Docker", "AWS SageMaker", "CI/CD"],
+      "technologies": [
+        "PyTorch",
+        "HuggingFace Transformers",
+        "LangChain",
+        "Python",
+        "Docker",
+        "AWS SageMaker",
+        "CI/CD"
+      ],
       "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/llm-playground",
       "demo": null,
@@ -812,7 +1184,17 @@
       "role": "AI Engineer / Prompt Engineer",
       "description": "Multi-channel customer support AI chatbot handling text and voice queries with RAG-powered context-aware responses and enterprise system integration.",
       "category": "ai",
-      "technologies": ["LangChain", "OpenAI GPT", "LLaMA", "RAG", "Python", "REST API", "Azure ML", "Docker", "CI/CD"],
+      "technologies": [
+        "LangChain",
+        "OpenAI GPT",
+        "LLaMA",
+        "RAG",
+        "Python",
+        "REST API",
+        "Azure ML",
+        "Docker",
+        "CI/CD"
+      ],
       "image": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/customer-support-chatbot",
       "demo": null,
@@ -847,7 +1229,16 @@
       "role": "AI/Embedded Integration Engineer",
       "description": "Autonomous AI agent for web research with multi-agent coordination, embedded into IoT/automotive dashboards for real-time decision support.",
       "category": "ai",
-      "technologies": ["Python", "LangGraph", "LLM Agents", "API Integration", "RAG", "Docker", "AWS Lambda", "CI/CD"],
+      "technologies": [
+        "Python",
+        "LangGraph",
+        "LLM Agents",
+        "API Integration",
+        "RAG",
+        "Docker",
+        "AWS Lambda",
+        "CI/CD"
+      ],
       "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/ask-the-web-agent",
       "demo": null,
@@ -882,7 +1273,17 @@
       "role": "LLM/AI Research Engineer",
       "description": "Advanced reasoning AI using multi-step problem solving with tree-of-thoughts, self-consistency checks, and optimized cloud inference.",
       "category": "ai",
-      "technologies": ["Transformers", "HuggingFace", "OpenAI API", "LLaMA-2", "RAG", "Python", "Docker", "AWS", "CI/CD"],
+      "technologies": [
+        "Transformers",
+        "HuggingFace",
+        "OpenAI API",
+        "LLaMA-2",
+        "RAG",
+        "Python",
+        "Docker",
+        "AWS",
+        "CI/CD"
+      ],
       "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/deep-research-ai",
       "demo": null,
@@ -917,7 +1318,16 @@
       "role": "AI Engineer",
       "description": "Cloud-deployed image generation platform using GANs and diffusion models with API endpoints for automated generation and prompt-based modification.",
       "category": "ai",
-      "technologies": ["PyTorch", "TensorFlow", "GANs", "Stable Diffusion", "Autoencoders", "Docker", "AWS SageMaker", "CI/CD"],
+      "technologies": [
+        "PyTorch",
+        "TensorFlow",
+        "GANs",
+        "Stable Diffusion",
+        "Autoencoders",
+        "Docker",
+        "AWS SageMaker",
+        "CI/CD"
+      ],
       "image": "https://images.unsplash.com/photo-1617791160505-6f00504e3519?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/image-generation-service",
       "demo": null,
@@ -952,7 +1362,17 @@
       "role": "Embedded AI Engineer",
       "description": "In-vehicle AI system for violence, weapon, and speech abuse detection with real-time inference on embedded hardware and cloud analytics.",
       "category": "automotive",
-      "technologies": ["NVIDIA Jetson Nano", "PyTorch", "TensorFlowLite", "YOLOv8", "Swin Transformer", "OpenCV", "Docker", "AWS", "CI/CD"],
+      "technologies": [
+        "NVIDIA Jetson Nano",
+        "PyTorch",
+        "TensorFlowLite",
+        "YOLOv8",
+        "Swin Transformer",
+        "OpenCV",
+        "Docker",
+        "AWS",
+        "CI/CD"
+      ],
       "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/edge-ai-threat-detection",
       "demo": null,
@@ -987,7 +1407,17 @@
       "role": "Embedded AI Engineer",
       "description": "Multi-modal AI system combining speech and gesture recognition for IVI personalization with cloud AI services integration.",
       "category": "automotive",
-      "technologies": ["TensorFlow", "PyTorch", "Transformers", "VOSK", "OpenCV", "AAOS", "LangChain", "Docker", "AWS Lambda"],
+      "technologies": [
+        "TensorFlow",
+        "PyTorch",
+        "Transformers",
+        "VOSK",
+        "OpenCV",
+        "AAOS",
+        "LangChain",
+        "Docker",
+        "AWS Lambda"
+      ],
       "image": "https://images.unsplash.com/photo-1589254065878-42c9da997008?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/speech-gesture-recognition",
       "demo": null,
@@ -1022,7 +1452,16 @@
       "role": "AI/Embedded Consultant",
       "description": "Retrieval-augmented generation system providing diagnostic guidance and maintenance suggestions with automotive knowledge base integration.",
       "category": "automotive",
-      "technologies": ["LangChain", "GPT/LLaMA", "RAG", "Python", "Embedded Linux", "REST APIs", "Docker", "AWS/Azure"],
+      "technologies": [
+        "LangChain",
+        "GPT/LLaMA",
+        "RAG",
+        "Python",
+        "Embedded Linux",
+        "REST APIs",
+        "Docker",
+        "AWS/Azure"
+      ],
       "image": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/automotive-rag-assistant",
       "demo": null,
@@ -1057,7 +1496,15 @@
       "role": "Lead Embedded Software Engineer",
       "description": "Custom embedded Linux platform optimized for automotive applications with real-time capabilities, safety features, and OTA update support.",
       "category": "embedded",
-      "technologies": ["Embedded Linux", "Yocto", "C++", "Device Drivers", "Real-time Kernel", "OTA Updates", "AUTOSAR"],
+      "technologies": [
+        "Embedded Linux",
+        "Yocto",
+        "C++",
+        "Device Drivers",
+        "Real-time Kernel",
+        "OTA Updates",
+        "AUTOSAR"
+      ],
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/autoos-plus",
       "demo": null,
@@ -1092,7 +1539,15 @@
       "role": "Embedded Computer Vision Engineer",
       "description": "High-performance computer vision system built with Rust for automotive applications with real-time object detection and tracking.",
       "category": "embedded",
-      "technologies": ["Rust", "OpenCV", "TensorFlow", "CUDA", "Real-time Processing", "Embedded Linux", "Docker"],
+      "technologies": [
+        "Rust",
+        "OpenCV",
+        "TensorFlow",
+        "CUDA",
+        "Real-time Processing",
+        "Embedded Linux",
+        "Docker"
+      ],
       "image": "https://images.unsplash.com/photo-1555255707-c07966088b7b?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/rustvision",
       "demo": null,
@@ -1127,7 +1582,15 @@
       "role": "Embedded C++ Engineer",
       "description": "Advanced secure bootloader with verified boot, encrypted firmware, and secure OTA update capabilities for automotive ECUs.",
       "category": "embedded",
-      "technologies": ["C++", "Secure Boot", "Cryptography", "Flash Memory", "UDS Protocol", "PKI", "AUTOSAR"],
+      "technologies": [
+        "C++",
+        "Secure Boot",
+        "Cryptography",
+        "Flash Memory",
+        "UDS Protocol",
+        "PKI",
+        "AUTOSAR"
+      ],
       "image": "https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/secureboot-plus",
       "demo": null,
@@ -1162,7 +1625,15 @@
       "role": "Embedded AI Integration Specialist",
       "description": "C++ framework for seamless AI model integration in embedded systems with optimized inference and hardware acceleration support.",
       "category": "embedded",
-      "technologies": ["C++17/20", "TensorFlow Lite", "ONNX Runtime", "CUDA", "OpenVINO", "CMake", "Docker"],
+      "technologies": [
+        "C++17/20",
+        "TensorFlow Lite",
+        "ONNX Runtime",
+        "CUDA",
+        "OpenVINO",
+        "CMake",
+        "Docker"
+      ],
       "image": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=800&h=600&fit=crop&crop=center",
       "github": "https://github.com/abdullah6484/ai-cpp-wrapper",
       "demo": null,
@@ -1277,10 +1748,10 @@
     "Yocto"
   ],
   "stats": {
-    "totalProjects": 34,
+    "totalProjects": 39,
     "completedProjects": 34,
     "technologiesUsed": 54,
-    "yearsExperience": 4,
+    "yearsExperience": "5+",
     "vehiclesDeployed": "100K+"
   }
-} 
+}
