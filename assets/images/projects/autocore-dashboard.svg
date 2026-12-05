@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="60%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#091529"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="rgba(255,255,255,0.12)"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <rect x="0" y="0" width="800" height="6" fill="#10b981"/>
+  <rect x="48" y="46" width="204" height="28" rx="14" fill="rgba(255,255,255,0.12)" stroke="#10b981" stroke-opacity="0.7"/>
+  <text x="62" y="65" fill="#10b981" font-family="monospace" font-size="12" font-weight="700">LINUX KERNEL · SOC BSP</text>
+  <rect x="676" y="46" width="76" height="28" rx="14" fill="rgba(255,255,255,0.1)"/>
+  <text x="714" y="65" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="700">2024</text>
+  <text x="48" y="152" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="800">AutoCore Dashboard –</text><text x="48" y="190" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="800">Embedded IVI Cluster</text>
+  <text x="48" y="330" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="500">Embedded Systems Engineer</text>
+  <line x1="48" y1="364" x2="752" y2="364" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+  
+        <rect x="538" y="76" width="8" height="16" rx="2" fill="#10b981" opacity="0.8"/><rect x="538" y="228" width="8" height="16" rx="2" fill="#10b981" opacity="0.8"/><rect x="556" y="76" width="8" height="16" rx="2" fill="#10b981" opacity="0.8"/><rect x="556" y="228" width="8" height="16" rx="2" fill="#10b981" opacity="0.8"/><rect x="574" y="76" width="8" height="16" rx="2" fill="#10b981" opacity="0.8"/><rect x="574" y="228" width="8" height="16" rx="2" fill="#10b981" opacity="0.8"/><rect x="592" y="76" width="8" height="16" rx="2" fill="#10b981" opacity="0.8"/><rect x="592" y="228" width="8" height="16" rx="2" fill="#10b981" opacity="0.8"/><rect x="610" y="76" width="8" height="16" rx="2" fill="#10b981" opacity="0.8"/><rect x="610" y="228" width="8" height="16" rx="2" fill="#10b981" opacity="0.8"/><rect x="628" y="76" width="8" height="16" rx="2" fill="#10b981" opacity="0.8"/><rect x="628" y="228" width="8" height="16" rx="2" fill="#10b981" opacity="0.8"/><rect x="646" y="76" width="8" height="16" rx="2" fill="#10b981" opacity="0.8"/><rect x="646" y="228" width="8" height="16" rx="2" fill="#10b981" opacity="0.8"/>
+        <rect x="520" y="94" width="165" height="132" rx="14" fill="rgba(255,255,255,0.07)" stroke="#10b981" stroke-width="2.5"/>
+        <rect x="542" y="116" width="121" height="88" rx="8" fill="rgba(16,185,129,0.14)" stroke="#10b981" stroke-opacity="0.7"/>
+        <text x="602" y="154" text-anchor="middle" fill="#fff" font-family="monospace" font-size="14" font-weight="700">ARM64 SoC</text>
+        <text x="602" y="176" text-anchor="middle" fill="#10b981" font-family="monospace" font-size="11">DTS · V4L2 · DVFS</text>
+        
+  <rect x="48" y="398" width="138" height="32" rx="16" fill="rgba(255,255,255,0.12)" stroke="#10b981" stroke-opacity="0.55"/><text x="117.0" y="419" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="600">Embedded Linux</text><rect x="198" y="398" width="84" height="32" rx="16" fill="rgba(255,255,255,0.12)" stroke="#10b981" stroke-opacity="0.55"/><text x="240.0" y="419" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="600">C++</text><rect x="294" y="398" width="84" height="32" rx="16" fill="rgba(255,255,255,0.12)" stroke="#10b981" stroke-opacity="0.55"/><text x="336.0" y="419" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="600">Qt/QML</text>
+</svg>

@@ -58,7 +58,7 @@ class ProjectManager {
                 description: 'Custom AAOS SystemUI, modular multi-display Car Launcher, and zero-copy 60fps Automotive EVS camera preview pipelines.',
                 category: 'automotive',
                 technologies: ['Android Automotive OS', 'AAOS', 'Kotlin', 'C++20', 'Binder IPC', 'AIDL', 'Automotive EVS'],
-                image: 'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&h=600&fit=crop&crop=center',
+                image: 'assets/images/projects/vw-aaos-ivi-evs.svg',
                 github: 'https://github.com/AbdullahAbdelhakeem6484',
                 linkedin: 'https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/',
                 status: 'featured',
@@ -302,7 +302,7 @@ class ProjectManager {
                     <img src="${this.getProjectImage(project)}"
                          alt="${project.title}"
                          loading="lazy"
-                         onerror="this.src='https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=800&h=600&fit=crop&crop=center'">
+                         onerror="this.onerror=null;this.src='${this.resolveAssetPath('assets/images/projects/vw-aaos-ivi-evs.svg')}'">
                     <div class="project-overlay">
                         <div class="project-links">
                             ${links}
@@ -369,8 +369,18 @@ class ProjectManager {
         return links;
     }
 
+    resolveAssetPath(path) {
+        if (!path) return '';
+        if (/^(https?:)?\/\//i.test(path) || path.startsWith('data:') || path.startsWith('/')) {
+            return path;
+        }
+        const cleaned = path.replace(/^\.\/+/, '');
+        return this.isFullProjectsPage ? `../${cleaned}` : `./${cleaned}`;
+    }
+
     getProjectImage(project) {
-        return project.image || 'https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=800&h=600&fit=crop&crop=center';
+        const img = project && project.image ? project.image : 'assets/images/projects/vw-aaos-ivi-evs.svg';
+        return this.resolveAssetPath(img);
     }
 
     getStatusText(status) {
@@ -493,15 +503,9 @@ class ProjectManager {
 
     animateProjectCards() {
         const cards = document.querySelectorAll('.project-card');
-        cards.forEach((card, index) => {
-            card.style.opacity = '0';
-            card.style.transform = 'translateY(16px)';
-
-            setTimeout(() => {
-                card.style.transition = 'opacity 0.35s ease-out, transform 0.35s ease-out';
-                card.style.opacity = '1';
-                card.style.transform = 'translateY(0)';
-            }, Math.min(index * 45, 360));
+        cards.forEach((card) => {
+            card.style.opacity = '1';
+            card.style.transform = 'translateY(0)';
         });
     }
 

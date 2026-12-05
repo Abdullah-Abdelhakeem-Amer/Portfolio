@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="60%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#091529"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="rgba(255,255,255,0.12)"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <rect x="0" y="0" width="800" height="6" fill="#a78bfa"/>
+  <rect x="48" y="46" width="220" height="28" rx="14" fill="rgba(255,255,255,0.12)" stroke="#a78bfa" stroke-opacity="0.7"/>
+  <text x="62" y="65" fill="#a78bfa" font-family="monospace" font-size="12" font-weight="700">AI · LLMs · RAG · AGENTS</text>
+  <rect x="676" y="46" width="76" height="28" rx="14" fill="rgba(255,255,255,0.1)"/>
+  <text x="714" y="65" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="700">2024</text>
+  <text x="48" y="152" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="800">Customer Support Chatbot –</text><text x="48" y="190" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="800">Multi-Channel AI Agent</text>
+  <text x="48" y="330" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="500">AI Engineer / Prompt Engineer</text>
+  <line x1="48" y1="364" x2="752" y2="364" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+  
+        <circle cx="530" cy="115" r="14" fill="rgba(167,139,250,0.25)" stroke="#a78bfa" stroke-width="2"/>
+        <circle cx="530" cy="195" r="14" fill="rgba(167,139,250,0.25)" stroke="#a78bfa" stroke-width="2"/>
+        <circle cx="610" cy="155" r="24" fill="rgba(167,139,250,0.3)" stroke="#fff" stroke-width="2.5"/>
+        <circle cx="700" cy="115" r="15" fill="rgba(56,189,248,0.25)" stroke="#38bdf8" stroke-width="2"/>
+        <circle cx="700" cy="195" r="15" fill="rgba(52,211,153,0.25)" stroke="#34d399" stroke-width="2"/>
+        <line x1="544" y1="120" x2="588" y2="146" stroke="#a78bfa" stroke-width="2"/>
+        <line x1="544" y1="190" x2="588" y2="164" stroke="#a78bfa" stroke-width="2"/>
+        <line x1="634" y1="146" x2="685" y2="120" stroke="#38bdf8" stroke-width="2"/>
+        <line x1="634" y1="164" x2="685" y2="190" stroke="#34d399" stroke-width="2"/>
+        <text x="610" y="160" text-anchor="middle" fill="#fff" font-family="monospace" font-size="12" font-weight="700">AI</text>
+        
+  <rect x="48" y="398" width="98" height="32" rx="16" fill="rgba(255,255,255,0.12)" stroke="#a78bfa" stroke-opacity="0.55"/><text x="97.0" y="419" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="600">LangChain</text><rect x="158" y="398" width="106" height="32" rx="16" fill="rgba(255,255,255,0.12)" stroke="#a78bfa" stroke-opacity="0.55"/><text x="211.0" y="419" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="600">OpenAI GPT</text><rect x="276" y="398" width="84" height="32" rx="16" fill="rgba(255,255,255,0.12)" stroke="#a78bfa" stroke-opacity="0.55"/><text x="318.0" y="419" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="600">LLaMA</text>
+</svg>

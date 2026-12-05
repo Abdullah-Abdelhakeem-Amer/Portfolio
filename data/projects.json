@@ -19,7 +19,7 @@
         "CarUxRestrictions",
         "Perfetto"
       ],
-      "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/vw-aaos-ivi-evs.svg",
       "github": "https://github.com/AbdullahAbdelhakeem6484",
       "demo": null,
       "youtube": "https://www.youtube.com/@abdullahabdelhakeem2092/playlists",
@@ -62,7 +62,7 @@
         "ftrace",
         "Python"
       ],
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/porsche-kernel-thermal-bsp.svg",
       "github": "https://github.com/AbdullahAbdelhakeem6484",
       "demo": null,
       "youtube": "https://www.youtube.com/@abdullahabdelhakeem2092/playlists",
@@ -104,7 +104,7 @@
         "Bazel",
         "GoogleTest"
       ],
-      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/bmw-foresight-adas-vhal.svg",
       "github": "https://github.com/AbdullahAbdelhakeem6484",
       "demo": null,
       "youtube": "https://www.youtube.com/@abdullahabdelhakeem2092/playlists",
@@ -146,7 +146,7 @@
         "SELinux",
         "Embedded Linux"
       ],
-      "image": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/aaos-broadcastradio-tuner.svg",
       "github": "https://github.com/AbdullahAbdelhakeem6484",
       "demo": null,
       "youtube": "https://www.youtube.com/@abdullahabdelhakeem2092/playlists",
@@ -187,7 +187,7 @@
         "Embedded Linux",
         "AAOS"
       ],
-      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/autoagent-rust-rl-rag.svg",
       "github": "https://github.com/AbdullahAbdelhakeem6484",
       "demo": null,
       "youtube": "https://www.youtube.com/@abdullahabdelhakeem2092/playlists",
@@ -223,7 +223,7 @@
         "Vehicle Property Manager",
         "Jetpack Compose"
       ],
-      "image": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/autodash-pro.svg",
       "github": "https://github.com/abdullah6484/Automotive_Android_Portfolio/tree/main/projects/autodash-pro",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=autodash-demo",
@@ -264,7 +264,7 @@
         "Vehicle HAL",
         "Speech Recognition"
       ],
-      "image": "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/autoivi-system.svg",
       "github": "https://github.com/abdullah6484/Automotive_Android_Portfolio/tree/main/projects/automotive-ivi-system",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=autoivi-demo",
@@ -305,7 +305,7 @@
         "Kotlin",
         "Administrative Portal"
       ],
-      "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800&h=600&fit=crop&crop=center&v=2024",
+      "image": "assets/images/projects/custom-tabletos.svg",
       "github": "https://github.com/abdullah6484/Automotive_Android_Portfolio/tree/main/projects/aosp-custom-rom",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=tabletos-demo",
@@ -347,7 +347,7 @@
         "Real-time Processing",
         "SQLite"
       ],
-      "image": "https://images.unsplash.com/photo-1542744094-3a31f272c490?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/canbridge-diagnostics.svg",
       "github": "https://github.com/abdullah6484/Automotive_Android_Portfolio/tree/main/projects/canbridge-diagnostics",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=canbridge-demo",
@@ -389,7 +389,7 @@
         "Real-time Monitoring",
         "REST APIs"
       ],
-      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/securefleet-manager.svg",
       "github": "https://github.com/abdullah6484/Automotive_Android_Portfolio/tree/main/projects/securefleet-manager",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=securefleet-demo",
@@ -431,7 +431,7 @@
         "Performance Tuning",
         "Safety Systems"
       ],
-      "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/vehicleos-aosp.svg",
       "github": "https://github.com/abdullah6484/Automotive_Android_Portfolio/tree/main/projects/vehicleos-aosp",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=vehicleos-demo",
@@ -473,7 +473,7 @@
         "AIDL",
         "C++"
       ],
-      "image": "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/seidrive-ivi.svg",
       "github": "https://github.com/abdullah6484/seidrive-ivi",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=seidrive-demo",
@@ -515,7 +515,7 @@
         "Real-time Systems",
         "Vehicle Diagnostics"
       ],
-      "image": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&h=600&fit=crop&crop=center&v=2024",
+      "image": "assets/images/projects/autocore-dashboard.svg",
       "github": "https://github.com/abdullah6484/autocore-dashboard",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=autocore-demo",
@@ -557,7 +557,7 @@
         "CAN Bus",
         "ADAS Integration"
       ],
-      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop&crop=center&v=2024",
+      "image": "assets/images/projects/drivesense-ivi.svg",
       "github": "https://github.com/abdullah6484/drivesense-ivi",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=drivesense-demo",
@@ -600,7 +600,7 @@
         "Vehicle HAL",
         "Native Services"
       ],
-      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/motionsync-ivi.svg",
       "github": "https://github.com/abdullah6484/motionsync-ivi",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=motionsync-demo",
@@ -643,7 +643,7 @@
         "SPI",
         "AUTOSAR"
       ],
-      "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/autocontrol-hal.svg",
       "github": "https://github.com/abdullah6484/autocontrol-hal",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=autocontrol-demo",
@@ -685,7 +685,7 @@
         "Image Processing",
         "Vehicle Networks"
       ],
-      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/visiondrive-ivi.svg",
       "github": "https://github.com/abdullah6484/visiondrive-ivi",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=visiondrive-demo",
@@ -727,7 +727,7 @@
         "Device Trees",
         "Performance Tuning"
       ],
-      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&h=600&fit=crop&crop=center&v=2024",
+      "image": "assets/images/projects/aosp-custom-rom-advanced.svg",
       "github": "https://github.com/abdullah6484/aosp-custom-rom-advanced",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=aosp-custom-demo",
@@ -768,7 +768,7 @@
         "Training Development",
         "Technical Documentation"
       ],
-      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/seitech-training.svg",
       "github": "https://github.com/abdullah6484/seitech-training",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=seitech-training",
@@ -810,7 +810,7 @@
         "CAN Bus",
         "Vehicle Diagnostics"
       ],
-      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/radar-rollout-porsche.svg",
       "github": null,
       "demo": null,
       "youtube": "https://youtube.com/watch?v=radar-porsche-demo",
@@ -852,7 +852,7 @@
         "Vehicle Networks",
         "ISO 26262"
       ],
-      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&h=600&fit=crop&crop=center&v=2024",
+      "image": "assets/images/projects/radar-rollout-vw.svg",
       "github": null,
       "demo": null,
       "youtube": "https://youtube.com/watch?v=radar-vw-demo",
@@ -895,7 +895,7 @@
         "UDS Protocol",
         "CAN"
       ],
-      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/dms-autosar-bootloader.svg",
       "github": null,
       "demo": null,
       "youtube": "https://youtube.com/watch?v=dms-bootloader",
@@ -937,7 +937,7 @@
         "CAN Bus",
         "AUTOSAR"
       ],
-      "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/dms-application.svg",
       "github": null,
       "demo": null,
       "youtube": "https://youtube.com/watch?v=dms-application",
@@ -979,7 +979,7 @@
         "Vehicle Networks",
         "Safety Systems"
       ],
-      "image": "https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/icg-cabin-guard.svg",
       "github": null,
       "demo": null,
       "youtube": "https://youtube.com/watch?v=icg-demo",
@@ -1021,7 +1021,7 @@
         "CAN Bus",
         "Graphics Optimization"
       ],
-      "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/cluster-display.svg",
       "github": "https://github.com/abdullah6484/cluster-display",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=cluster-demo",
@@ -1064,7 +1064,7 @@
         "PKI",
         "Network Security"
       ],
-      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/cybersecurity-stack.svg",
       "github": null,
       "demo": null,
       "youtube": "https://youtube.com/watch?v=cybersecurity-demo",
@@ -1107,7 +1107,7 @@
         "AWS",
         "Video Streaming"
       ],
-      "image": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/seihub.svg",
       "github": "https://github.com/abdullah6484/seihub",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=seihub-demo",
@@ -1150,7 +1150,7 @@
         "AWS SageMaker",
         "CI/CD"
       ],
-      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/llm-playground.svg",
       "github": "https://github.com/abdullah6484/llm-playground",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=llm-playground-demo",
@@ -1195,7 +1195,7 @@
         "Docker",
         "CI/CD"
       ],
-      "image": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/customer-support-chatbot.svg",
       "github": "https://github.com/abdullah6484/customer-support-chatbot",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=chatbot-demo",
@@ -1239,7 +1239,7 @@
         "AWS Lambda",
         "CI/CD"
       ],
-      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/ask-the-web-agent.svg",
       "github": "https://github.com/abdullah6484/ask-the-web-agent",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=web-agent-demo",
@@ -1284,7 +1284,7 @@
         "AWS",
         "CI/CD"
       ],
-      "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/deep-research-reasoning-ai.svg",
       "github": "https://github.com/abdullah6484/deep-research-ai",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=reasoning-ai-demo",
@@ -1328,7 +1328,7 @@
         "AWS SageMaker",
         "CI/CD"
       ],
-      "image": "https://images.unsplash.com/photo-1617791160505-6f00504e3519?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/image-generation-service.svg",
       "github": "https://github.com/abdullah6484/image-generation-service",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=image-gen-demo",
@@ -1373,7 +1373,7 @@
         "AWS",
         "CI/CD"
       ],
-      "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/edge-ai-threat-detection.svg",
       "github": "https://github.com/abdullah6484/edge-ai-threat-detection",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=threat-detection-demo",
@@ -1418,7 +1418,7 @@
         "Docker",
         "AWS Lambda"
       ],
-      "image": "https://images.unsplash.com/photo-1589254065878-42c9da997008?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/speech-gesture-recognition.svg",
       "github": "https://github.com/abdullah6484/speech-gesture-recognition",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=speech-gesture-demo",
@@ -1462,7 +1462,7 @@
         "Docker",
         "AWS/Azure"
       ],
-      "image": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/automotive-rag-assistant.svg",
       "github": "https://github.com/abdullah6484/automotive-rag-assistant",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=rag-assistant-demo",
@@ -1505,7 +1505,7 @@
         "OTA Updates",
         "AUTOSAR"
       ],
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/autoos-plus.svg",
       "github": "https://github.com/abdullah6484/autoos-plus",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=autoos-demo",
@@ -1548,7 +1548,7 @@
         "Embedded Linux",
         "Docker"
       ],
-      "image": "https://images.unsplash.com/photo-1555255707-c07966088b7b?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/rustvision.svg",
       "github": "https://github.com/abdullah6484/rustvision",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=rustvision-demo",
@@ -1591,7 +1591,7 @@
         "PKI",
         "AUTOSAR"
       ],
-      "image": "https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/secureboot-plus.svg",
       "github": "https://github.com/abdullah6484/secureboot-plus",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=secureboot-demo",
@@ -1634,7 +1634,7 @@
         "CMake",
         "Docker"
       ],
-      "image": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=800&h=600&fit=crop&crop=center",
+      "image": "assets/images/projects/ai-cpp-wrapper.svg",
       "github": "https://github.com/abdullah6484/ai-cpp-wrapper",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=ai-wrapper-demo",

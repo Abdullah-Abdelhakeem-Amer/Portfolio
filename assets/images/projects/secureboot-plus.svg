@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="60%" stop-color="#991b1b"/>
+      <stop offset="100%" stop-color="#091529"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="rgba(255,255,255,0.12)"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <rect x="0" y="0" width="800" height="6" fill="#f59e0b"/>
+  <rect x="48" y="46" width="228" height="28" rx="14" fill="rgba(255,255,255,0.12)" stroke="#f59e0b" stroke-opacity="0.7"/>
+  <text x="62" y="65" fill="#f59e0b" font-family="monospace" font-size="12" font-weight="700">RADAR · HSM CYBERSECURITY</text>
+  <rect x="676" y="46" width="76" height="28" rx="14" fill="rgba(255,255,255,0.1)"/>
+  <text x="714" y="65" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="700">2024-2025</text>
+  <text x="48" y="152" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="800">SecureBoot &amp; Secure</text><text x="48" y="190" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="800">Flashing++ – Secure</text><text x="48" y="228" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="800">Bootloader System</text>
+  <text x="48" y="330" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="500">Embedded C++ Engineer</text>
+  <line x1="48" y1="364" x2="752" y2="364" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+  
+        <circle cx="605" cy="160" r="82" fill="none" stroke="#f59e0b" stroke-opacity="0.28" stroke-width="2"/>
+        <circle cx="605" cy="160" r="56" fill="none" stroke="#f59e0b" stroke-opacity="0.5" stroke-width="2"/>
+        <circle cx="605" cy="160" r="30" fill="rgba(245,158,11,0.18)" stroke="#f59e0b" stroke-width="2"/>
+        <path d="M605 102 L648 122 V162 C648 192 628 212 605 222 C582 212 562 192 562 162 V122 Z" fill="rgba(15,23,42,0.75)" stroke="#f59e0b" stroke-width="2.5"/>
+        <text x="605" y="168" text-anchor="middle" fill="#fff" font-family="monospace" font-size="13" font-weight="700">HSM</text>
+        
+  <rect x="48" y="398" width="84" height="32" rx="16" fill="rgba(255,255,255,0.12)" stroke="#f59e0b" stroke-opacity="0.55"/><text x="90.0" y="419" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="600">C++</text><rect x="144" y="398" width="114" height="32" rx="16" fill="rgba(255,255,255,0.12)" stroke="#f59e0b" stroke-opacity="0.55"/><text x="201.0" y="419" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="600">Secure Boot</text><rect x="270" y="398" width="122" height="32" rx="16" fill="rgba(255,255,255,0.12)" stroke="#f59e0b" stroke-opacity="0.55"/><text x="331.0" y="419" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="600">Cryptography</text>
+</svg>
