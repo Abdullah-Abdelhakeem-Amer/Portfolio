@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Bit Pulse Podcasts — Automotive Software &amp; Embedded Systems</title>
+    <link>https://abdullah-abdelhakeem-amer.github.io/Portfolio/podcasts/</link>
+    <description>Technical discussions on Android Automotive OS (AAOS/AOSP), Linux Kernel, Binder IPC, HALs, Embedded Systems, Problem Solving &amp; System Design, and AI Agents by Abdullah Abdelhakeem Amer.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 05 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Episode 001: The Future of Automotive Android</title>
+      <link>https://abdullah-abdelhakeem-amer.github.io/Portfolio/podcasts/episodes/episode-001.html</link>
+      <description>Exploring Android Automotive OS trends, AOSP customization, Vehicle HAL integration, and next-generation EV cockpit platforms.</description>
+      <guid>https://abdullah-abdelhakeem-amer.github.io/Portfolio/podcasts/episodes/episode-001.html</guid>
+    </item>
+    <item>
+      <title>Episode 002: Embedded Linux &amp; Real-Time Systems in Automotive</title>
+      <link>https://abdullah-abdelhakeem-amer.github.io/Portfolio/podcasts/episodes/episode-002.html</link>
+      <description>Deep dive into Linux Kernel drivers, Yocto Project, Multi-SoC BSP bring-up, and real-time automotive systems engineering.</description>
+      <guid>https://abdullah-abdelhakeem-amer.github.io/Portfolio/podcasts/episodes/episode-002.html</guid>
+    </item>
+  </channel>
+</rss>

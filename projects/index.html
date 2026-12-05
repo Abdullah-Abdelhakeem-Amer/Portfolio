@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Complete portfolio of 34+ projects in Embedded Linux, Android AOSP, Modern C++, and AI/ML. Automotive IVI systems, embedded drivers, AI agents, and production-ready solutions.">
-    <meta name="keywords" content="embedded linux projects, android aosp projects, automotive ivi, embedded systems portfolio, c++ projects, ai ml projects, yocto projects, kernel drivers">
-    <meta name="author" content="Abdullah Abdelhakeem">
+    <meta name="description" content="Complete portfolio of 45+ projects in Android Automotive OS (AAOS/AOSP), Linux Kernel, Embedded Firmware & Peripherals, Binder IPC, HALs, Native Services, C++/Rust/Kotlin/Python, Problem Solving & System Design, and AI/LLM/AI Agents.">
+    <meta name="keywords" content="android automotive projects, aaos, aosp, embedded linux projects, linux kernel, binder ipc, vhal, c++ projects, rust, ai agents, llm">
+    <meta name="author" content="Abdullah Abdelhakeem Amer">
+    <link rel="canonical" href="https://abdullah-abdelhakeem-amer.github.io/Portfolio/projects/">
     
-    <title>All Projects - Embedded Linux & Android AOSP | Abdullah Abdelhakeem</title>
+    <title>All Projects — Senior Android Automotive &amp; Embedded Systems Engineer | Abdullah Abdelhakeem Amer</title>
     
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="../assets/icons/favicon.ico">
@@ -17,6 +18,7 @@
     <link rel="stylesheet" href="../assets/css/components.css">
     <link rel="stylesheet" href="../assets/css/responsive.css">
     <link rel="stylesheet" href="../assets/css/temp-images.css">
+    <link rel="stylesheet" href="../assets/css/modern.css">
     
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,6 +29,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+    <div class="scroll-progress-bar" id="scroll-progress-bar" aria-hidden="true"></div>
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
@@ -72,51 +75,52 @@
                 <div class="hero-main">
                     <h1 class="hero-title">Complete Project Portfolio</h1>
                     <p class="hero-subtitle">
-                        <strong>Embedded Linux & Android AOSP Specialist</strong> — Comprehensive showcase of 34+ production-ready projects 
-                        spanning Automotive Android (AOSP), Embedded Linux (Yocto/Kernel/Drivers), Modern C++ (14/17/20), 
-                        and AI/ML (LLMs, Edge AI, RAG). Delivering optimized, secure, and scalable embedded systems solutions.
+                        <strong>Senior Android Automotive, Embedded Linux &amp; Firmware Engineer</strong> — Comprehensive showcase of 45+ production and R&amp;D projects 
+                        spanning AAOS/AOSP, Linux Kernel, Embedded Firmware &amp; Peripherals (SPI/I2C/UART/CAN/DMA/ADC), Binder IPC, HALs, Modern C++/Rust/Kotlin/Python, Problem Solving &amp; System Design, and AI/LLM/AI Agents.
                     </p>
                     
                     <div class="tech-stack" style="margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center;">
-                        <span class="tech-badge" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500;">Android AOSP</span>
-                        <span class="tech-badge" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500;">Embedded Linux</span>
-                        <span class="tech-badge" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500;">QNX</span>
-                        <span class="tech-badge" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500;">C++</span>
-                        <span class="tech-badge" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500;">Kotlin</span>
-                        <span class="tech-badge" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500;">Java</span>
-                        <span class="tech-badge" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500;">Python</span>
+                        <span class="tech-badge" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500;">AAOS / AOSP</span>
+                        <span class="tech-badge" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500;">Linux Kernel &amp; BSP</span>
+                        <span class="tech-badge" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500;">Firmware &amp; Peripherals</span>
+                        <span class="tech-badge" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500;">Binder IPC / HAL</span>
+                        <span class="tech-badge" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500;">C++17/20/23</span>
                         <span class="tech-badge" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500;">Rust</span>
+                        <span class="tech-badge" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500;">Kotlin</span>
+                        <span class="tech-badge" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500;">Python</span>
+                        <span class="tech-badge" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500;">Problem Solving &amp; System Design</span>
+                        <span class="tech-badge" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500;">AI / LLMs / Agents</span>
                     </div>
                 </div>
                 
                 <div class="projects-stats">
                     <div class="stat">
-                        <span class="stat-number">34</span>
+                        <span class="stat-number">45</span>
                         <span class="stat-label">Total Projects</span>
                     </div>
                     <div class="stat">
-                        <span class="stat-number">18</span>
+                        <span class="stat-number">19+</span>
                         <span class="stat-label">Automotive AOSP</span>
                     </div>
                     <div class="stat">
+                        <span class="stat-number">18+</span>
+                        <span class="stat-label">Embedded Linux &amp; FW</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">17+</span>
+                        <span class="stat-label">AI / LLM Projects</span>
+                    </div>
+                    <div class="stat">
                         <span class="stat-number">10+</span>
-                        <span class="stat-label">Embedded Linux</span>
+                        <span class="stat-label">Vehicle Platforms</span>
                     </div>
                     <div class="stat">
-                        <span class="stat-number">12</span>
-                        <span class="stat-label">AI/ML Projects</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number">10+</span>
-                        <span class="stat-label">Vehicles Deployed</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number">5+</span>
+                        <span class="stat-number">6+</span>
                         <span class="stat-label">Years Experience</span>
                     </div>
                 </div>
                 
-                <div style="margin-top: 2rem; padding: 1.5rem; background: rgba(59, 130, 246, 0.05); border-radius: 12px; border-left: 4px solid #3b82f6;">
+                <div class="projects-browse-note" style="margin-top: 2rem; padding: 1.5rem; background: rgba(59, 130, 246, 0.05); border-radius: 12px; border-left: 4px solid #3b82f6;">
                     <p style="margin: 0; font-size: 1rem; line-height: 1.6;">
                         <i class="fas fa-info-circle" style="color: #3b82f6; margin-right: 8px;"></i>
                         <strong>Browse by Technology:</strong> Use the filters below to explore projects by specific technology stacks. 
@@ -155,13 +159,21 @@
                         <i class="fab fa-linux"></i>
                         Embedded Linux
                     </button>
+                    <button class="filter-btn" data-filter="firmware">
+                        <i class="fas fa-microchip"></i>
+                        Firmware &amp; Peripherals
+                    </button>
                     <button class="filter-btn" data-filter="cpp">
                         <i class="fas fa-code"></i>
-                        C++ (14/17/20)
+                        C++ (14/17/20/23)
+                    </button>
+                    <button class="filter-btn" data-filter="rust">
+                        <i class="fas fa-cogs"></i>
+                        Rust
                     </button>
                     <button class="filter-btn" data-filter="ai-ml">
                         <i class="fas fa-brain"></i>
-                        AI & ML
+                        AI / LLMs &amp; Agents
                     </button>
                 </div>
                 
@@ -379,12 +391,12 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <h3>Abdullah Abdelhakeem</h3>
-                    <p>Senior Automotive Android Developer specializing in embedded systems and AOSP customization.</p>
+                    <p>Senior Android Automotive &amp; Embedded Systems Engineer | AAOS/AOSP &bull; Linux Kernel &bull; Binder IPC &bull; HAL &bull; Native Services &bull; C++/Rust/Kotlin/Python | Problem Solving &amp; System Design | AI/LLM/AI Agents.</p>
                     <div class="social-links">
-                        <a href="https://linkedin.com/in/abdullah-abdelhakeem" target="_blank" aria-label="LinkedIn">
+                        <a href="https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/" target="_blank" aria-label="LinkedIn">
                             <i class="fab fa-linkedin"></i>
                         </a>
-                        <a href="https://github.com/abdullah6484" target="_blank" aria-label="GitHub">
+                        <a href="https://github.com/AbdullahAbdelhakeem6484" target="_blank" aria-label="GitHub">
                             <i class="fab fa-github"></i>
                         </a>
                         <a href="mailto:abdullah.abdelhakeem25@gmail.com" aria-label="Email">
@@ -396,6 +408,7 @@
                 <div class="footer-section">
                     <h4>Quick Links</h4>
                     <ul>
+                        <li><a href="https://drive.google.com/drive/folders/1XfmfWf7D9TBm6izT0qkpgJavuQ2yHP8P?usp=sharing" target="_blank" rel="noopener noreferrer">Latest CV (Drive)</a></li>
                         <li><a href="../index.html#about">About</a></li>
                         <li><a href="../index.html#services">Services</a></li>
                         <li><a href="../index.html#projects">Featured Projects</a></li>
@@ -422,71 +435,47 @@
             </div>
             
             <div class="footer-bottom">
-                <p>&copy; 2024 Abdullah Abdelhakeem. All rights reserved.</p>
+                <p>&copy; 2026 Abdullah Abdelhakeem Amer. All rights reserved.</p>
             </div>
         </div>
     </footer>
+    <!-- Back to Top Button -->
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
 
     <!-- Scripts -->
-    <script src="../assets/js/main.js"></script>
     <script src="../assets/js/projects.js"></script>
+    <script src="../assets/js/main.js"></script>
     <script>
-        // Additional project page specific functionality
-        document.addEventListener('DOMContentLoaded', function() {
-            // Initialize project search
-            const searchInput = document.getElementById('project-search');
-            const clearSearchBtn = document.getElementById('clear-search');
-            const sortSelect = document.getElementById('sort-projects');
-            
-            searchInput.addEventListener('input', function(e) {
-                const searchTerm = e.target.value;
-                if (searchTerm.length > 0) {
-                    clearSearchBtn.style.display = 'block';
-                } else {
-                    clearSearchBtn.style.display = 'none';
-                }
-                
-                if (window.projectManager) {
-                    window.projectManager.handleSearch(searchTerm);
-                }
-            });
-            
-            clearSearchBtn.addEventListener('click', function() {
-                searchInput.value = '';
-                clearSearchBtn.style.display = 'none';
-                if (window.projectManager) {
-                    window.projectManager.handleSearch('');
-                }
-            });
-            
-            sortSelect.addEventListener('change', function(e) {
-                if (window.projectManager) {
-                    window.projectManager.sortProjects(e.target.value);
-                }
-            });
-        });
-        
         function clearAllFilters() {
-            // Clear search
-            document.getElementById('project-search').value = '';
-            document.getElementById('clear-search').style.display = 'none';
+            const searchInput = document.getElementById('project-search');
+            const clearBtn = document.getElementById('clear-search');
+            if (searchInput) searchInput.value = '';
+            if (clearBtn) clearBtn.style.display = 'none';
             
-            // Reset filter to "all"
             document.querySelectorAll('.filter-btn').forEach(btn => {
                 btn.classList.remove('active');
+                btn.setAttribute('aria-pressed', 'false');
             });
-            document.querySelector('[data-filter="all"]').classList.add('active');
+            const allBtn = document.querySelector('[data-filter="all"]');
+            if (allBtn) {
+                allBtn.classList.add('active');
+                allBtn.setAttribute('aria-pressed', 'true');
+            }
             
-            // Reset sort
-            document.getElementById('sort-projects').value = 'newest';
+            const sortSel = document.getElementById('sort-projects');
+            if (sortSel) sortSel.value = 'newest';
             
-            // Trigger project manager refresh
             if (window.projectManager) {
                 window.projectManager.currentFilter = 'all';
-                window.projectManager.filterProjects('all');
-                window.projectManager.handleSearch('');
+                window.projectManager.currentSearch = '';
+                window.projectManager.currentSort = 'newest';
+                window.projectManager.applyFiltersAndRender();
             }
         }
     </script>
+    <script src="../assets/js/modern-features.js"></script>
 </body>
 </html> 

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b2545"/>
+      <stop offset="60%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#091529"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="rgba(255,255,255,0.12)"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <rect x="0" y="0" width="800" height="6" fill="#60a5fa"/>
+  <rect x="48" y="46" width="228" height="28" rx="14" fill="rgba(255,255,255,0.12)" stroke="#60a5fa" stroke-opacity="0.7"/>
+  <text x="62" y="65" fill="#60a5fa" font-family="monospace" font-size="12" font-weight="700">MODERN C++20 · ADAS / HPC</text>
+  <rect x="676" y="46" width="76" height="28" rx="14" fill="rgba(255,255,255,0.1)"/>
+  <text x="714" y="65" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="700">2024</text>
+  <text x="48" y="152" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="800">AI-C++ Wrapper – AI</text><text x="48" y="190" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="800">Integration Framework</text>
+  <text x="48" y="330" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="500">Embedded AI Integration Specialist</text>
+  <line x1="48" y1="364" x2="752" y2="364" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+  
+        <line x1="510" y1="210" x2="575" y2="120" stroke="#60a5fa" stroke-width="2.5"/>
+        <line x1="575" y1="120" x2="650" y2="165" stroke="#60a5fa" stroke-width="2.5"/>
+        <line x1="650" y1="165" x2="715" y2="95" stroke="#34d399" stroke-width="3"/>
+        <line x1="510" y1="210" x2="650" y2="165" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" stroke-dasharray="5 5"/>
+        <circle cx="510" cy="210" r="10" fill="#60a5fa"/><circle cx="575" cy="120" r="10" fill="#60a5fa"/>
+        <circle cx="650" cy="165" r="10" fill="#34d399"/><circle cx="715" cy="95" r="12" fill="#34d399"/>
+        <text x="610" y="238" text-anchor="middle" fill="#60a5fa" font-family="monospace" font-size="12" font-weight="700">C++20 · A* / BAZEL · 94%+</text>
+        
+  <rect x="48" y="398" width="90" height="32" rx="16" fill="rgba(255,255,255,0.12)" stroke="#60a5fa" stroke-opacity="0.55"/><text x="93.0" y="419" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="600">C++17/20</text><rect x="150" y="398" width="146" height="32" rx="16" fill="rgba(255,255,255,0.12)" stroke="#60a5fa" stroke-opacity="0.55"/><text x="223.0" y="419" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="600">TensorFlow Lite</text><rect x="308" y="398" width="122" height="32" rx="16" fill="rgba(255,255,255,0.12)" stroke="#60a5fa" stroke-opacity="0.55"/><text x="369.0" y="419" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="600">ONNX Runtime</text>
+</svg>
