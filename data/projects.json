@@ -19,7 +19,7 @@
         "CarUxRestrictions",
         "Perfetto"
       ],
-      "image": "assets/images/projects/vw-aaos-ivi-evs.svg",
+      "image": "assets/images/projects/covers/aaos-cockpit-evs.jpg",
       "github": "https://github.com/AbdullahAbdelhakeem6484",
       "demo": null,
       "youtube": "https://www.youtube.com/@abdullahabdelhakeem2092/playlists",
@@ -62,7 +62,7 @@
         "ftrace",
         "Python"
       ],
-      "image": "assets/images/projects/porsche-kernel-thermal-bsp.svg",
+      "image": "assets/images/projects/covers/kernel-thermal-bsp.jpg",
       "github": "https://github.com/AbdullahAbdelhakeem6484",
       "demo": null,
       "youtube": "https://www.youtube.com/@abdullahabdelhakeem2092/playlists",
@@ -104,7 +104,7 @@
         "Bazel",
         "GoogleTest"
       ],
-      "image": "assets/images/projects/bmw-foresight-adas-vhal.svg",
+      "image": "assets/images/projects/covers/adas-localization-cpp.jpg",
       "github": "https://github.com/AbdullahAbdelhakeem6484",
       "demo": null,
       "youtube": "https://www.youtube.com/@abdullahabdelhakeem2092/playlists",
@@ -146,7 +146,7 @@
         "SELinux",
         "Embedded Linux"
       ],
-      "image": "assets/images/projects/aaos-broadcastradio-tuner.svg",
+      "image": "assets/images/projects/covers/tuner-audio-cockpit.jpg",
       "github": "https://github.com/AbdullahAbdelhakeem6484",
       "demo": null,
       "youtube": "https://www.youtube.com/@abdullahabdelhakeem2092/playlists",
@@ -187,7 +187,7 @@
         "Embedded Linux",
         "AAOS"
       ],
-      "image": "assets/images/projects/autoagent-rust-rl-rag.svg",
+      "image": "assets/images/projects/covers/ai-agent-diagnostics.jpg",
       "github": "https://github.com/AbdullahAbdelhakeem6484",
       "demo": null,
       "youtube": "https://www.youtube.com/@abdullahabdelhakeem2092/playlists",
@@ -211,6 +211,256 @@
       ]
     },
     {
+      "id": "firmware-peripheral-drivers-suite",
+      "title": "ARM Cortex-M Bare-Metal & RTOS Firmware — Full Peripheral Driver Suite",
+      "role": "Senior Embedded Firmware & Low-Level Driver Engineer",
+      "description": "Production-grade Embedded C / Modern C++ bare-metal and RTOS firmware driver library for ARM Cortex-M / NXP S32K344 / STM32 MCUs covering SPI, I2C, UART, CAN/CAN-FD, DMA, ADC, PWM, Timers, GPIO, NVIC Interrupts, Watchdog, and SWDL Bootloader.",
+      "category": "embedded",
+      "technologies": [
+        "Embedded C",
+        "Modern C++17",
+        "Firmware",
+        "ARM Cortex-M",
+        "NXP S32K344",
+        "STM32",
+        "SPI",
+        "I2C",
+        "UART",
+        "CAN / CAN-FD",
+        "DMA",
+        "ADC",
+        "PWM",
+        "Timers & Interrupts",
+        "RTOS",
+        "MISRA-C",
+        "Trace32 JTAG"
+      ],
+      "image": "assets/images/projects/covers/firmware-peripherals-mcu.jpg",
+      "github": "https://github.com/AbdullahAbdelhakeem6484",
+      "linkedin": "https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/",
+      "status": "featured",
+      "year": "2026",
+      "impact": "Zero-copy DMA-driven SPI/I2C/UART/CAN-FD drivers with deterministic ISR latency (<12µs) validated via Logic Analyzer & Oscilloscope.",
+      "features": [
+        "Register-level & HAL drivers for SPI, I2C, UART/LIN, CAN/CAN-FD, DMA, 12-bit ADC, PWM, Hardware Timers, GPIO, and Watchdog",
+        "Zero-copy circular DMA ring buffers reducing CPU interrupt overhead by 70%+ under burst bus traffic",
+        "Deterministic NVIC interrupt priority architecture, mutex/semaphore synchronization, and MISRA-C static compliance (Coverity)",
+        "Dual-bank SWDL / HSM secure bootloader with CRC/signature verification and fail-safe rollback",
+        "Hardware bench validation using Lauterbach Trace32 JTAG, oscilloscopes, and multi-channel logic analyzers"
+      ],
+      "challenges": [
+        "Eliminating I2C clock-stretching bus lockups and SPI/DMA cache coherency races on Cortex-M7",
+        "Enforcing hard real-time ISR latency ceilings while multiplexing CAN-FD, ADC sampling, and PWM motor control"
+      ],
+      "results": [
+        "Sub-12µs worst-case interrupt response time measured on oscilloscope and Trace32",
+        "Reusable layered MCAL/HAL peripheral firmware across NXP S32K344, TI TDA3x, and STM32 boards"
+      ]
+    },
+    {
+      "id": "aaos-multizone-audio-hal",
+      "title": "AAOS Multi-Zone Audio Routing, CarAudioService & IAudioControl HAL",
+      "role": "Senior Android Automotive Audio & HAL Engineer",
+      "description": "End-to-end Android Automotive OS audio architecture spanning CarAudioService multi-zone routing, AIDL IAudioControl HAL, DSP volume/ducking orchestration, Bluetooth A2DP/HFP telephony, and low-latency navigation/voice focus management.",
+      "category": "automotive",
+      "technologies": [
+        "Android Automotive OS",
+        "AAOS",
+        "AOSP",
+        "CarAudioService",
+        "Audio HAL (IAudioControl)",
+        "AIDL",
+        "Modern C++20",
+        "Binder IPC",
+        "ALSA / TinyALSA",
+        "DSP",
+        "Bluetooth A2DP/HFP",
+        "Kotlin"
+      ],
+      "image": "assets/images/projects/covers/tuner-audio-cockpit.jpg",
+      "github": "https://github.com/AbdullahAbdelhakeem6484",
+      "linkedin": "https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/",
+      "status": "featured",
+      "year": "2025-2026",
+      "impact": "Seamless multi-zone driver/passenger audio isolation, deterministic ducking for ADAS chimes, and full AAOS Audio CTS/VTS pass.",
+      "features": [
+        "Custom car_audio_configuration.xml & AudioPolicyConfig routing across Driver, Front Passenger, and Rear Entertainment zones",
+        "Native C++ AIDL IAudioControl HAL coordinating DSP fade/balance, gain stages, and audio focus ducking/muting",
+        "Concurrent handling of Media, Navigation, ADAS Emergency Alerts, BroadcastRadio Tuner, and Bluetooth HFP/A2DP streams",
+        "ALSA/TinyALSA PCM mixer tuning and Perfetto audio pipeline glitch/underrun elimination"
+      ],
+      "challenges": [
+        "Preventing audio underruns and priority inversions when emergency ADAS chimes preempt active tuner/media streams",
+        "Synchronizing hardware DSP gain states with CarAudioManager volume groups across power-cycle suspend/resume"
+      ],
+      "results": [
+        "Zero audible pops/glitches during 72-hour continuous multi-zone soak testing",
+        "100% pass rate on Android Automotive Audio CTS and VTS compliance suites"
+      ]
+    },
+    {
+      "id": "aaos-pasa-hmi-ux-launcher",
+      "title": "AAOS Default Platform HMI/UX — Multi-Display Launcher & Activities Engine",
+      "role": "Senior AAOS HMI/UX & Android Framework Engineer",
+      "description": "Designed and built a customizable OEM default platform application and multi-display Car Launcher for next-gen EV cockpits using Kotlin, Jetpack StateFlow/MVI, Android Activities/TaskView, CarUxRestrictions, and Runtime Resource Overlays (RROs).",
+      "category": "automotive",
+      "technologies": [
+        "Android Automotive OS",
+        "AAOS",
+        "Kotlin",
+        "HMI / UX",
+        "Android Activities",
+        "TaskView",
+        "Jetpack StateFlow",
+        "MVI / MVVM",
+        "CarUxRestrictions",
+        "RROs",
+        "SystemUI",
+        "Perfetto"
+      ],
+      "image": "assets/images/projects/covers/aaos-cockpit-evs.jpg",
+      "github": "https://github.com/AbdullahAbdelhakeem6484",
+      "linkedin": "https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/",
+      "status": "featured",
+      "year": "2026",
+      "impact": "Sustained 60fps cockpit UX across center + cluster + passenger screens with instant OEM brand skinning via RROs.",
+      "features": [
+        "Modular TaskView host embedding live Navigation, Tuner/Media, Climate, and Vehicle Status activities side-by-side",
+        "Driver-distraction safety enforcement integrating CarUxRestrictions across speed/gear state transitions",
+        "Multi-brand theming via Runtime Resource Overlays (RROs) without recompiling core platform APKs",
+        "Frame-time profiling in Perfetto eliminating main-thread Binder stalls and GC jank"
+      ],
+      "challenges": [
+        "Managing Activity lifecycles and input focus seamlessly across Multi-User Multi-Display (MUMD) zones",
+        "Guaranteeing cold-start KPI targets from ignition-on to interactive launcher home screen"
+      ],
+      "results": [
+        "Zero dropped frames (60fps P99) under simultaneous map panning, camera overlay, and audio playback",
+        "Single codebase deployed across multiple OEM cockpit display resolutions"
+      ]
+    },
+    {
+      "id": "embedded-ai-quantization-soc",
+      "title": "Embedded AI Model Compression & INT8 Quantization Engine for ADAS SoCs",
+      "role": "Embedded AI & Edge Optimization Engineer",
+      "description": "End-to-end deep learning optimization pipeline applying post-training INT8 quantization, quantization-aware training (QAT), structured channel pruning, and mixed-precision inference for multi-camera ADAS perception on NVIDIA/TI/Qualcomm Edge SoCs.",
+      "category": "ai",
+      "technologies": [
+        "PyTorch",
+        "TensorFlow Lite",
+        "ONNX Runtime",
+        "INT8 Quantization",
+        "Model Pruning",
+        "Fixed-Point / Mixed Precision",
+        "Modern C++20",
+        "Python",
+        "Embedded AI",
+        "ADAS Perception",
+        "NVIDIA Jetson / TI SoCs"
+      ],
+      "image": "assets/images/projects/covers/edge-ai-quantization.jpg",
+      "github": "https://github.com/AbdullahAbdelhakeem6484",
+      "linkedin": "https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/",
+      "status": "featured",
+      "year": "2025-2026",
+      "impact": "3.4× inference speedup and 72% memory footprint reduction with <0.6% mAP degradation on embedded automotive SoCs.",
+      "features": [
+        "Structured channel pruning and INT8/FP16 mixed-precision calibration pipelines in PyTorch & ONNX",
+        "Custom C++20 zero-copy tensor pre/post-processing kernels optimized for ARM NEON SIMD & cache locality",
+        "Hardware profiling of memory bandwidth, L2 cache misses, and NPU/DSP operator fallback bottlenecks",
+        "Automated accuracy vs. latency Pareto benchmarking harness across edge SoC targets"
+      ],
+      "challenges": [
+        "Preserving small-object nighttime detection accuracy under aggressive INT8 quantization",
+        "Eliminating CPU-to-NPU memory copy bottlenecks on memory-constrained embedded boards"
+      ],
+      "results": [
+        "3.4× latency reduction enabling real-time 30+ FPS multi-stream perception under strict thermal budgets",
+        "72% model size compression facilitating fast OTA model updates"
+      ]
+    },
+    {
+      "id": "multisoc-yocto-ota-bringup",
+      "title": "Multi-SoC Yocto Linux BSP, U-Boot A/B Secure OTA & Device Tree Platform",
+      "role": "Senior Embedded Linux & BSP Bring-Up Engineer",
+      "description": "Unified Embedded Linux BSP architecture spanning Qualcomm, Renesas R-Car, NXP, and Raspberry Pi 4 targets with customized U-Boot bootloaders, Device Tree (.dts/.dtsi) hardware bring-up, Linux kernel drivers, and atomic A/B OTA updates.",
+      "category": "embedded",
+      "technologies": [
+        "Embedded Linux",
+        "Yocto Project",
+        "BitBake",
+        "Linux Kernel",
+        "U-Boot",
+        "Device Trees (.dts/.dtsi)",
+        "A/B OTA (RAUC)",
+        "SPI/I2C/GPIO",
+        "Qualcomm / Renesas / NXP / RPi4",
+        "C/C++",
+        "Bash"
+      ],
+      "image": "assets/images/projects/covers/kernel-thermal-bsp.jpg",
+      "github": "https://github.com/AbdullahAbdelhakeem6484",
+      "linkedin": "https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/",
+      "status": "completed",
+      "year": "2025",
+      "impact": "Atomic fail-safe A/B OTA firmware rollbacks with <3.8s fast-boot Linux bring-up across multiple SoC families.",
+      "features": [
+        "Custom Yocto meta-layers, recipes, and SDKs targeting multi-vendor ARM64 automotive evaluation boards",
+        "Device Tree (.dts/.dtsi) pinmux (pinctrl), clock tree, regulator, and SPI/I2C/V4L2 peripheral bring-up",
+        "Atomic dual-partition A/B OTA updates with U-Boot boot-counter fallback and dm-verity rootfs integrity",
+        "Fast-boot optimization stripping kernel initcalls and parallelizing systemd units"
+      ],
+      "challenges": [
+        "Abstracting vendor-specific bootloader and kernel differences into a single maintainable Yocto layer hierarchy",
+        "Guaranteeing zero-brick recovery on unexpected power-loss mid-OTA write"
+      ],
+      "results": [
+        "Sub-4 second Linux boot to user-space Wayland/service readiness",
+        "100% power-cut resilience verified over 500+ automated OTA interruption cycles"
+      ]
+    },
+    {
+      "id": "system-design-lockfree-broker",
+      "title": "High-Throughput Lock-Free C++20 Telemetry Broker & System Design Engine",
+      "role": "Systems Architect & C++ Performance Engineer",
+      "description": "Scalable distributed & embedded telemetry ingestion architecture combining lock-free std::atomic SPSC/MPMC ring buffers, cache-line-aligned memory pools, consistent-hashing sharding, and algorithmic graph/priority scheduling.",
+      "category": "automotive",
+      "technologies": [
+        "Modern C++20",
+        "System Design",
+        "Problem Solving & DSA",
+        "Lock-Free Concurrency",
+        "SIMD",
+        "Cache-Line Alignment",
+        "Distributed Systems",
+        "Clean Architecture",
+        "SOLID",
+        "GoogleTest",
+        "Valgrind",
+        "Python"
+      ],
+      "image": "assets/images/projects/covers/adas-localization-cpp.jpg",
+      "github": "https://github.com/AbdullahAbdelhakeem6484",
+      "linkedin": "https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/",
+      "status": "featured",
+      "year": "2026",
+      "impact": "Sustains >2.5M telemetry events/sec at sub-50µs P99 latency with zero heap allocations on hot paths and 95%+ GTest coverage.",
+      "features": [
+        "Lock-free std::atomic ring buffers with alignas(64) false-sharing prevention and custom arena allocators",
+        "Scalable partition/sharding routing, backpressure flow control, and circuit-breaker fault isolation",
+        "Algorithmic routing & priority queue scheduling (Dijkstra/A*, time-wheel timers, bounded LRU caches)",
+        "Verified race-free and leak-free with Valgrind Helgrind/Memcheck, TSAN, and Python load-test benchmarks"
+      ],
+      "challenges": [
+        "Preventing tail-latency spikes under sudden 10× sensor telemetry bursts across multi-core NUMA/SMP CPUs",
+        "Balancing strict memory ordering (acquire/release) correctness with peak hardware cache throughput"
+      ],
+      "results": [
+        "2.5M+ msg/sec sustained throughput with P99 latency under 50 microseconds",
+        "Clean Architecture blueprint used for technical mentorship and Manara-aligned system design reviews"
+      ]
+    },
+    {
       "id": "autodash-pro",
       "title": "AutoDash Pro",
       "role": "Lead Android Developer",
@@ -223,7 +473,7 @@
         "Vehicle Property Manager",
         "Jetpack Compose"
       ],
-      "image": "assets/images/projects/autodash-pro.svg",
+      "image": "assets/images/projects/covers/aaos-cockpit-evs.jpg",
       "github": "https://github.com/abdullah6484/Automotive_Android_Portfolio/tree/main/projects/autodash-pro",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=autodash-demo",
@@ -264,7 +514,7 @@
         "Vehicle HAL",
         "Speech Recognition"
       ],
-      "image": "assets/images/projects/autoivi-system.svg",
+      "image": "assets/images/projects/covers/aaos-cockpit-evs.jpg",
       "github": "https://github.com/abdullah6484/Automotive_Android_Portfolio/tree/main/projects/automotive-ivi-system",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=autoivi-demo",
@@ -305,7 +555,7 @@
         "Kotlin",
         "Administrative Portal"
       ],
-      "image": "assets/images/projects/custom-tabletos.svg",
+      "image": "assets/images/projects/covers/aaos-cockpit-evs.jpg",
       "github": "https://github.com/abdullah6484/Automotive_Android_Portfolio/tree/main/projects/aosp-custom-rom",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=tabletos-demo",
@@ -347,7 +597,7 @@
         "Real-time Processing",
         "SQLite"
       ],
-      "image": "assets/images/projects/canbridge-diagnostics.svg",
+      "image": "assets/images/projects/covers/firmware-peripherals-mcu.jpg",
       "github": "https://github.com/abdullah6484/Automotive_Android_Portfolio/tree/main/projects/canbridge-diagnostics",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=canbridge-demo",
@@ -389,7 +639,7 @@
         "Real-time Monitoring",
         "REST APIs"
       ],
-      "image": "assets/images/projects/securefleet-manager.svg",
+      "image": "assets/images/projects/covers/adas-localization-cpp.jpg",
       "github": "https://github.com/abdullah6484/Automotive_Android_Portfolio/tree/main/projects/securefleet-manager",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=securefleet-demo",
@@ -431,7 +681,7 @@
         "Performance Tuning",
         "Safety Systems"
       ],
-      "image": "assets/images/projects/vehicleos-aosp.svg",
+      "image": "assets/images/projects/covers/kernel-thermal-bsp.jpg",
       "github": "https://github.com/abdullah6484/Automotive_Android_Portfolio/tree/main/projects/vehicleos-aosp",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=vehicleos-demo",
@@ -473,7 +723,7 @@
         "AIDL",
         "C++"
       ],
-      "image": "assets/images/projects/seidrive-ivi.svg",
+      "image": "assets/images/projects/covers/aaos-cockpit-evs.jpg",
       "github": "https://github.com/abdullah6484/seidrive-ivi",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=seidrive-demo",
@@ -515,7 +765,7 @@
         "Real-time Systems",
         "Vehicle Diagnostics"
       ],
-      "image": "assets/images/projects/autocore-dashboard.svg",
+      "image": "assets/images/projects/covers/yocto-cluster-wayland.jpg",
       "github": "https://github.com/abdullah6484/autocore-dashboard",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=autocore-demo",
@@ -557,7 +807,7 @@
         "CAN Bus",
         "ADAS Integration"
       ],
-      "image": "assets/images/projects/drivesense-ivi.svg",
+      "image": "assets/images/projects/covers/aaos-cockpit-evs.jpg",
       "github": "https://github.com/abdullah6484/drivesense-ivi",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=drivesense-demo",
@@ -600,7 +850,7 @@
         "Vehicle HAL",
         "Native Services"
       ],
-      "image": "assets/images/projects/motionsync-ivi.svg",
+      "image": "assets/images/projects/covers/aaos-cockpit-evs.jpg",
       "github": "https://github.com/abdullah6484/motionsync-ivi",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=motionsync-demo",
@@ -643,7 +893,7 @@
         "SPI",
         "AUTOSAR"
       ],
-      "image": "assets/images/projects/autocontrol-hal.svg",
+      "image": "assets/images/projects/covers/firmware-peripherals-mcu.jpg",
       "github": "https://github.com/abdullah6484/autocontrol-hal",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=autocontrol-demo",
@@ -685,7 +935,7 @@
         "Image Processing",
         "Vehicle Networks"
       ],
-      "image": "assets/images/projects/visiondrive-ivi.svg",
+      "image": "assets/images/projects/covers/computer-vision-rust.jpg",
       "github": "https://github.com/abdullah6484/visiondrive-ivi",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=visiondrive-demo",
@@ -727,7 +977,7 @@
         "Device Trees",
         "Performance Tuning"
       ],
-      "image": "assets/images/projects/aosp-custom-rom-advanced.svg",
+      "image": "assets/images/projects/covers/kernel-thermal-bsp.jpg",
       "github": "https://github.com/abdullah6484/aosp-custom-rom-advanced",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=aosp-custom-demo",
@@ -768,7 +1018,7 @@
         "Training Development",
         "Technical Documentation"
       ],
-      "image": "assets/images/projects/seitech-training.svg",
+      "image": "assets/images/projects/covers/kernel-thermal-bsp.jpg",
       "github": "https://github.com/abdullah6484/seitech-training",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=seitech-training",
@@ -810,7 +1060,7 @@
         "CAN Bus",
         "Vehicle Diagnostics"
       ],
-      "image": "assets/images/projects/radar-rollout-porsche.svg",
+      "image": "assets/images/projects/covers/radar-cybersecurity-ecu.jpg",
       "github": null,
       "demo": null,
       "youtube": "https://youtube.com/watch?v=radar-porsche-demo",
@@ -852,7 +1102,7 @@
         "Vehicle Networks",
         "ISO 26262"
       ],
-      "image": "assets/images/projects/radar-rollout-vw.svg",
+      "image": "assets/images/projects/covers/radar-cybersecurity-ecu.jpg",
       "github": null,
       "demo": null,
       "youtube": "https://youtube.com/watch?v=radar-vw-demo",
@@ -895,7 +1145,7 @@
         "UDS Protocol",
         "CAN"
       ],
-      "image": "assets/images/projects/dms-autosar-bootloader.svg",
+      "image": "assets/images/projects/covers/firmware-peripherals-mcu.jpg",
       "github": null,
       "demo": null,
       "youtube": "https://youtube.com/watch?v=dms-bootloader",
@@ -937,7 +1187,7 @@
         "CAN Bus",
         "AUTOSAR"
       ],
-      "image": "assets/images/projects/dms-application.svg",
+      "image": "assets/images/projects/covers/dms-camera-vision.jpg",
       "github": null,
       "demo": null,
       "youtube": "https://youtube.com/watch?v=dms-application",
@@ -979,7 +1229,7 @@
         "Vehicle Networks",
         "Safety Systems"
       ],
-      "image": "assets/images/projects/icg-cabin-guard.svg",
+      "image": "assets/images/projects/covers/dms-camera-vision.jpg",
       "github": null,
       "demo": null,
       "youtube": "https://youtube.com/watch?v=icg-demo",
@@ -1021,7 +1271,7 @@
         "CAN Bus",
         "Graphics Optimization"
       ],
-      "image": "assets/images/projects/cluster-display.svg",
+      "image": "assets/images/projects/covers/yocto-cluster-wayland.jpg",
       "github": "https://github.com/abdullah6484/cluster-display",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=cluster-demo",
@@ -1064,7 +1314,7 @@
         "PKI",
         "Network Security"
       ],
-      "image": "assets/images/projects/cybersecurity-stack.svg",
+      "image": "assets/images/projects/covers/radar-cybersecurity-ecu.jpg",
       "github": null,
       "demo": null,
       "youtube": "https://youtube.com/watch?v=cybersecurity-demo",
@@ -1107,7 +1357,7 @@
         "AWS",
         "Video Streaming"
       ],
-      "image": "assets/images/projects/seihub.svg",
+      "image": "assets/images/projects/covers/kernel-thermal-bsp.jpg",
       "github": "https://github.com/abdullah6484/seihub",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=seihub-demo",
@@ -1150,7 +1400,7 @@
         "AWS SageMaker",
         "CI/CD"
       ],
-      "image": "assets/images/projects/llm-playground.svg",
+      "image": "assets/images/projects/covers/ai-agent-diagnostics.jpg",
       "github": "https://github.com/abdullah6484/llm-playground",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=llm-playground-demo",
@@ -1195,7 +1445,7 @@
         "Docker",
         "CI/CD"
       ],
-      "image": "assets/images/projects/customer-support-chatbot.svg",
+      "image": "assets/images/projects/covers/ai-agent-diagnostics.jpg",
       "github": "https://github.com/abdullah6484/customer-support-chatbot",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=chatbot-demo",
@@ -1239,7 +1489,7 @@
         "AWS Lambda",
         "CI/CD"
       ],
-      "image": "assets/images/projects/ask-the-web-agent.svg",
+      "image": "assets/images/projects/covers/ai-agent-diagnostics.jpg",
       "github": "https://github.com/abdullah6484/ask-the-web-agent",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=web-agent-demo",
@@ -1284,7 +1534,7 @@
         "AWS",
         "CI/CD"
       ],
-      "image": "assets/images/projects/deep-research-reasoning-ai.svg",
+      "image": "assets/images/projects/covers/ai-agent-diagnostics.jpg",
       "github": "https://github.com/abdullah6484/deep-research-ai",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=reasoning-ai-demo",
@@ -1328,7 +1578,7 @@
         "AWS SageMaker",
         "CI/CD"
       ],
-      "image": "assets/images/projects/image-generation-service.svg",
+      "image": "assets/images/projects/covers/edge-ai-quantization.jpg",
       "github": "https://github.com/abdullah6484/image-generation-service",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=image-gen-demo",
@@ -1373,7 +1623,7 @@
         "AWS",
         "CI/CD"
       ],
-      "image": "assets/images/projects/edge-ai-threat-detection.svg",
+      "image": "assets/images/projects/covers/radar-cybersecurity-ecu.jpg",
       "github": "https://github.com/abdullah6484/edge-ai-threat-detection",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=threat-detection-demo",
@@ -1418,7 +1668,7 @@
         "Docker",
         "AWS Lambda"
       ],
-      "image": "assets/images/projects/speech-gesture-recognition.svg",
+      "image": "assets/images/projects/covers/tuner-audio-cockpit.jpg",
       "github": "https://github.com/abdullah6484/speech-gesture-recognition",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=speech-gesture-demo",
@@ -1462,7 +1712,7 @@
         "Docker",
         "AWS/Azure"
       ],
-      "image": "assets/images/projects/automotive-rag-assistant.svg",
+      "image": "assets/images/projects/covers/ai-agent-diagnostics.jpg",
       "github": "https://github.com/abdullah6484/automotive-rag-assistant",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=rag-assistant-demo",
@@ -1505,7 +1755,7 @@
         "OTA Updates",
         "AUTOSAR"
       ],
-      "image": "assets/images/projects/autoos-plus.svg",
+      "image": "assets/images/projects/covers/kernel-thermal-bsp.jpg",
       "github": "https://github.com/abdullah6484/autoos-plus",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=autoos-demo",
@@ -1548,7 +1798,7 @@
         "Embedded Linux",
         "Docker"
       ],
-      "image": "assets/images/projects/rustvision.svg",
+      "image": "assets/images/projects/covers/computer-vision-rust.jpg",
       "github": "https://github.com/abdullah6484/rustvision",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=rustvision-demo",
@@ -1591,7 +1841,7 @@
         "PKI",
         "AUTOSAR"
       ],
-      "image": "assets/images/projects/secureboot-plus.svg",
+      "image": "assets/images/projects/covers/radar-cybersecurity-ecu.jpg",
       "github": "https://github.com/abdullah6484/secureboot-plus",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=secureboot-demo",
@@ -1634,7 +1884,7 @@
         "CMake",
         "Docker"
       ],
-      "image": "assets/images/projects/ai-cpp-wrapper.svg",
+      "image": "assets/images/projects/covers/firmware-peripherals-mcu.jpg",
       "github": "https://github.com/abdullah6484/ai-cpp-wrapper",
       "demo": null,
       "youtube": "https://youtube.com/watch?v=ai-wrapper-demo",

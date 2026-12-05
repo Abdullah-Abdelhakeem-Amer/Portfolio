@@ -58,7 +58,7 @@ class ProjectManager {
                 description: 'Custom AAOS SystemUI, modular multi-display Car Launcher, and zero-copy 60fps Automotive EVS camera preview pipelines.',
                 category: 'automotive',
                 technologies: ['Android Automotive OS', 'AAOS', 'Kotlin', 'C++20', 'Binder IPC', 'AIDL', 'Automotive EVS'],
-                image: 'assets/images/projects/vw-aaos-ivi-evs.svg',
+                image: 'assets/images/projects/covers/aaos-cockpit-evs.jpg',
                 github: 'https://github.com/AbdullahAbdelhakeem6484',
                 linkedin: 'https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/',
                 status: 'featured',
@@ -138,6 +138,26 @@ class ProjectManager {
                     tech.includes('buildroot') ||
                     tech.includes('device tree')
                 ) || project.category === 'embedded';
+
+            case 'firmware':
+                return techStack.some(tech =>
+                    tech.includes('firmware') ||
+                    tech.includes('spi') ||
+                    tech.includes('i2c') ||
+                    tech.includes('uart') ||
+                    tech.includes('dma') ||
+                    tech.includes('adc') ||
+                    tech.includes('pwm') ||
+                    tech.includes('can') ||
+                    tech.includes('cortex-m') ||
+                    tech.includes('stm32') ||
+                    tech.includes('s32k') ||
+                    tech.includes('tda3x') ||
+                    tech.includes('bootloader') ||
+                    tech.includes('rtos') ||
+                    tech.includes('autosar') ||
+                    tech.includes('jtag')
+                );
 
             case 'cpp':
                 return techStack.some(tech =>
@@ -302,7 +322,7 @@ class ProjectManager {
                     <img src="${this.getProjectImage(project)}"
                          alt="${project.title}"
                          loading="lazy"
-                         onerror="this.onerror=null;this.src='${this.resolveAssetPath('assets/images/projects/vw-aaos-ivi-evs.svg')}'">
+                         onerror="this.onerror=null;this.src='${this.resolveAssetPath('assets/images/projects/covers/aaos-cockpit-evs.jpg')}'">
                     <div class="project-overlay">
                         <div class="project-links">
                             ${links}
@@ -379,7 +399,7 @@ class ProjectManager {
     }
 
     getProjectImage(project) {
-        const img = project && project.image ? project.image : 'assets/images/projects/vw-aaos-ivi-evs.svg';
+        const img = project && project.image ? project.image : 'assets/images/projects/covers/aaos-cockpit-evs.jpg';
         return this.resolveAssetPath(img);
     }
 
@@ -503,9 +523,15 @@ class ProjectManager {
 
     animateProjectCards() {
         const cards = document.querySelectorAll('.project-card');
-        cards.forEach((card) => {
-            card.style.opacity = '1';
-            card.style.transform = 'translateY(0)';
+        cards.forEach((card, index) => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(16px)';
+
+            setTimeout(() => {
+                card.style.transition = 'opacity 0.35s ease-out, transform 0.35s ease-out';
+                card.style.opacity = '1';
+                card.style.transform = 'translateY(0)';
+            }, Math.min(index * 45, 360));
         });
     }
 

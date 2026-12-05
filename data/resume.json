@@ -1,7 +1,7 @@
 {
   "personalInfo": {
     "name": "Abdullah Abdelhakeem Amer",
-    "title": "Senior Android Automotive & Embedded Systems Engineer | AAOS/AOSP • Linux Kernel • Binder IPC • HAL • Native Services • C++/Rust/Kotlin/Python | Problem Solving & System Design | AI/LLM/AI Agents",
+    "title": "Senior Android Automotive, Embedded Linux & Firmware Engineer | AAOS/AOSP • Linux Kernel • Firmware & Peripherals (SPI/I2C/UART/CAN/DMA/ADC) • Binder IPC • HAL • C++/Rust/Kotlin/Python | Problem Solving & System Design | AI/LLM/AI Agents",
     "email": "abdullah.abdelhakeem25@gmail.com",
     "phone": "+201060178099",
     "location": "Cairo, Egypt (Open to Relocation & Remote)",
@@ -13,7 +13,7 @@
     "calendly": "https://calendly.com/abdullah-abdelhakeem/personal-meeting"
   },
 
-  "summary": "Senior Android Automotive (AAOS/AOSP) & Embedded Linux Systems Engineer with 5+ years of production automotive engineering experience across Tier-1 OEMs (VW Group, Porsche, BMW Group, APTIV, HELLA). Specializes in end-to-end platform and systems architecture spanning Linux Kernel, Device Drivers & Multi-SoC BSP, AIDL/HIDL HALs (VHAL, BroadcastRadio Tuner, Audio, Camera/EVS), Binder IPC, Native C++/Rust Services, CarService, HMI/UX (SystemUI, Car Launcher, Activities), Problem Solving & System Design, and Edge AI / LLM / AI Agent integration.",
+  "summary": "Senior Android Automotive (AAOS/AOSP), Embedded Linux & Firmware Systems Engineer with 6+ years of production automotive & embedded engineering experience across Tier-1 OEMs (VW Group, Porsche, BMW Group, APTIV, HELLA). Specializes in end-to-end platform, firmware, and systems architecture spanning Bare-Metal/RTOS Firmware & Peripherals (SPI, I2C, UART, CAN/CAN-FD, DMA, ADC, PWM, Timers, Interrupts, Watchdog, Bootloaders), Linux Kernel, Device Drivers & Multi-SoC BSP, AIDL/HIDL HALs (VHAL, BroadcastRadio Tuner, Audio, Camera/EVS), Binder IPC, Native C++/Rust Services, CarService, HMI/UX, Problem Solving & System Design, and Edge AI / LLM / AI Agent integration.",
 
   "experience": [
     {
@@ -268,6 +268,16 @@
           { "name": "SoC Bring-Up, Device Trees (.dts/.dtsi) & U-Boot", "level": 92 },
           { "name": "Thermal/DVFS, ftrace, Perfetto & Trace32 JTAG", "level": 92 },
           { "name": "RTOS (TI Sys/Bios, QNX Neutrino)", "level": 88 }
+        ]
+      },
+      {
+        "category": "Embedded Firmware & MCU Peripherals",
+        "skills": [
+          { "name": "Bare-Metal & RTOS Firmware (ARM Cortex-M, NXP S32K344, TI TDA3x, STM32)", "level": 94 },
+          { "name": "Communication Buses (SPI, I2C, UART, CAN/CAN-FD, LIN, Ethernet)", "level": 95 },
+          { "name": "Core MCU Peripherals (DMA, ADC/DAC, PWM, Timers, GPIO, Interrupts, WDT)", "level": 94 },
+          { "name": "Bootloaders (SWDL, U-Boot, HSM Secure Boot) & MISRA-C", "level": 92 },
+          { "name": "Hardware Lab Debugging (Trace32 JTAG, Oscilloscope, Logic Analyzer)", "level": 93 }
         ]
       },
       {

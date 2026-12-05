@@ -58,6 +58,18 @@
             ],
             tech: ['Linux Kernel', 'Yocto Project', 'U-Boot / LK', 'Device Trees (.dts)', 'I2C / SPI / GPIO / V4L2', 'Thermal / DVFS', 'TI Sys/Bios RTOS', 'QNX RTOS', 'Trace32 JTAG', 'HSM / SecOC']
         },
+        firmware: {
+            badge: 'LAYER 2B · EMBEDDED FIRMWARE & MCU PERIPHERALS',
+            title: 'Bare-Metal / RTOS Firmware, Low-Level Peripherals & Bootloaders',
+            summary: 'Engineering deterministic bare-metal and RTOS firmware across ARM Cortex-M, NXP S32K344, TI TDA3x (ARM/DSP), and STM32 with register-level peripheral mastery and hardware bench verification.',
+            highlights: [
+                'Communication Peripherals: SPI, I2C, UART/USART, CAN / CAN-FD, LIN, I2S, and Automotive Ethernet / SOME/IP register & MCAL drivers',
+                'Core MCU Peripherals: Zero-copy DMA circular buffers, 12-bit ADC/DAC sampling, PWM motor/actuator control, Hardware Timers/ICU, GPIO, NVIC Interrupts, and Watchdog (WDT)',
+                'Real-Time Firmware & Bootloaders: TI Sys/Bios RTOS, QNX, FreeRTOS, SWDL dual-bank flash bootloaders, HSM Secure Boot, AUTOSAR BSW/SecOC, and MISRA-C compliance',
+                'Silicon-Level Lab Validation: Lauterbach Trace32 JTAG debugging, multi-channel oscilloscopes, logic analyzers, Vector CANoe, and Coverity static analysis'
+            ],
+            tech: ['Embedded C / C++', 'SPI / I2C / UART', 'CAN / CAN-FD / LIN', 'DMA / ADC / PWM', 'Timers / GPIO / NVIC', 'Watchdog / Bootloaders', 'NXP S32K344 / STM32', 'TI TDA3x / RTOS', 'MISRA-C', 'Trace32 / Oscilloscope']
+        },
         ai: {
             badge: 'LAYER 1 · AI, LLMs, EDGE VISION & AI AGENTS',
             title: 'On-Device Edge AI in AAOS, LLMs, RAG & Autonomous Diagnostic Agents',
@@ -163,7 +175,7 @@
             { label: 'About Me & Career Timeline (2014–2026)', tag: 'Section', action: () => jumpTo('#about') },
             { label: 'Interactive Architecture & System Design Stack', tag: 'Section', action: () => jumpTo('#architecture') },
             { label: 'Core Engineering Services', tag: 'Section', action: () => jumpTo('#services') },
-            { label: 'Featured Projects Explorer (39+)', tag: 'Section', action: () => jumpTo('#projects') },
+            { label: 'Featured Projects Explorer (45+)', tag: 'Section', action: () => jumpTo('#projects') },
             { label: 'All Projects Dedicated Page', tag: 'Page', action: () => { window.location.href = './projects/'; } },
             { label: 'Certifications & Manara System Design', tag: 'Section', action: () => jumpTo('#certificates') },
             { label: 'Colleague & Manager Testimonials', tag: 'Section', action: () => jumpTo('#testimonials') },

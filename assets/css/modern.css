@@ -1362,16 +1362,11 @@ textarea:focus-visible {
   display: block;
 }
 
-/* Ensure cards stay crisp and immediately readable without long blank fade delays */
-.service-card,
-.startup-card,
-.service-card.animate-in,
-.startup-card.animate-in,
+/* Prevent scroll-reveal from trapping cards invisible */
 .service-card.animate-on-scroll,
 .startup-card.animate-on-scroll,
 .section.animate-on-scroll {
   opacity: 1 !important;
-  animation: none !important;
 }
 
 /* Subpage Project Image Sizing */
