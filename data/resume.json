@@ -1,18 +1,19 @@
 {
   "personalInfo": {
     "name": "Abdullah Abdelhakeem Amer",
-    "title": "Senior Android Automotive & Embedded Systems Engineer | AAOS/AOSP • Linux Kernel • Binder IPC • HAL • Native Services • C++/Rust/Kotlin/Python | AI/LLM/AI Agents",
+    "title": "Senior Android Automotive & Embedded Systems Engineer | AAOS/AOSP • Linux Kernel • Binder IPC • HAL • Native Services • C++/Rust/Kotlin/Python | Problem Solving & System Design | AI/LLM/AI Agents",
     "email": "abdullah.abdelhakeem25@gmail.com",
     "phone": "+201060178099",
     "location": "Cairo, Egypt (Open to Relocation & Remote)",
     "linkedin": "https://www.linkedin.com/in/abdullah-abdelhakeem-3b5338116/",
     "github": "https://github.com/AbdullahAbdelhakeem6484",
     "website": "https://abdullah-abdelhakeem-amer.github.io/Portfolio/",
+    "cvUrl": "https://drive.google.com/drive/folders/1XfmfWf7D9TBm6izT0qkpgJavuQ2yHP8P?usp=sharing",
     "youtube": "https://www.youtube.com/@abdullahabdelhakeem2092/playlists",
     "calendly": "https://calendly.com/abdullah-abdelhakeem/personal-meeting"
   },
 
-  "summary": "Senior Android Automotive (AAOS/AOSP) & Embedded Linux Systems Engineer with 5+ years of production automotive engineering experience across Tier-1 OEMs (VW Group, Porsche, BMW Group, APTIV, HELLA). Specializes in end-to-end platform and systems architecture spanning Linux Kernel, Device Drivers & Multi-SoC BSP, AIDL/HIDL HALs (VHAL, BroadcastRadio Tuner, Audio, Camera/EVS), Binder IPC, Native C++/Rust Services, CarService, HMI/UX (SystemUI, Car Launcher, Activities), and Edge AI / LLM / AI Agent integration.",
+  "summary": "Senior Android Automotive (AAOS/AOSP) & Embedded Linux Systems Engineer with 5+ years of production automotive engineering experience across Tier-1 OEMs (VW Group, Porsche, BMW Group, APTIV, HELLA). Specializes in end-to-end platform and systems architecture spanning Linux Kernel, Device Drivers & Multi-SoC BSP, AIDL/HIDL HALs (VHAL, BroadcastRadio Tuner, Audio, Camera/EVS), Binder IPC, Native C++/Rust Services, CarService, HMI/UX (SystemUI, Car Launcher, Activities), Problem Solving & System Design, and Edge AI / LLM / AI Agent integration.",
 
   "experience": [
     {
@@ -286,6 +287,15 @@
           { "name": "PyTorch (YOLOv8, Swin Transformer, PPO RL)", "level": 88 },
           { "name": "On-Device Edge AI (TensorFlow Lite, VOSK, OpenCV)", "level": 90 },
           { "name": "AWS Machine Learning Specialty & MLOps", "level": 86 }
+        ]
+      },
+      {
+        "category": "Problem Solving & System Design",
+        "skills": [
+          { "name": "Data Structures, Algorithms & Graph Search (Dijkstra / A*)", "level": 94 },
+          { "name": "Automotive & Distributed System Design (Manara Certified)", "level": 93 },
+          { "name": "Clean Architecture, SOLID, Design Patterns & Concurrency", "level": 94 },
+          { "name": "Competitive Programming & Complex RCA (LeetCode / HackerRank)", "level": 90 }
         ]
       }
     ],

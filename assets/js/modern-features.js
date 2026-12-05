@@ -69,6 +69,18 @@
                 'Model optimization awareness (quantization, pruning, fixed-point/mixed precision) & AWS ML Specialty cloud-to-edge MLOps'
             ],
             tech: ['PyTorch', 'TensorFlow Lite', 'LLMs & AI Agents', 'LangChain & RAG', 'YOLOv8 / Swin', 'VOSK Voice AI', 'OpenCV', 'Rust', 'Python', 'AWS ML Specialty']
+        },
+        'system-design': {
+            badge: 'FOUNDATION · PROBLEM SOLVING & SYSTEM DESIGN',
+            title: 'Algorithms, High-Throughput Concurrency & Scalable System Architecture',
+            summary: 'Applying rigorous algorithmic problem solving, Manara-certified System Design, and Clean Architecture principles across embedded ECUs, distributed platforms, and real-time software.',
+            highlights: [
+                'Algorithmic Problem Solving & DSA: production graph routing (Dijkstra, A*), spatial indexing, dynamic programming, trees, and competitive programming on LeetCode & HackerRank',
+                'System Design & Architecture (Manara Tech Certified): scalable microservice & automotive middleware architectures, IPC decoupling, fault tolerance, backpressure, and high availability',
+                'Low-Level Performance & Concurrency: lock-free std::atomic ring queues, cache-line alignment, SIMD vectorization, memory layout optimization, and zero-copy buffer pipelines',
+                'Maintainable Software Engineering: Clean Architecture, SOLID principles, RAII/PImpl, TDD with GoogleTest/GMock (94%+ coverage), and systematic Root-Cause Analysis (RCA)'
+            ],
+            tech: ['Algorithms & DSA', 'System Design', 'Clean Architecture', 'SOLID & Patterns', 'Dijkstra / A*', 'Lock-Free Concurrency', 'Scalability & Caching', 'LeetCode / HackerRank', 'Manara Certified']
         }
     };
 
@@ -149,14 +161,16 @@
         const baseItems = [
             { label: 'Home / Hero Overview', tag: 'Section', action: () => jumpTo('#home') },
             { label: 'About Me & Career Timeline (2014–2026)', tag: 'Section', action: () => jumpTo('#about') },
-            { label: 'Interactive Automotive Architecture Stack', tag: 'Section', action: () => jumpTo('#architecture') },
+            { label: 'Interactive Architecture & System Design Stack', tag: 'Section', action: () => jumpTo('#architecture') },
             { label: 'Core Engineering Services', tag: 'Section', action: () => jumpTo('#services') },
             { label: 'Featured Projects Explorer (39+)', tag: 'Section', action: () => jumpTo('#projects') },
             { label: 'All Projects Dedicated Page', tag: 'Page', action: () => { window.location.href = './projects/'; } },
-            { label: 'Certifications & Credentials', tag: 'Section', action: () => jumpTo('#certificates') },
+            { label: 'Certifications & Manara System Design', tag: 'Section', action: () => jumpTo('#certificates') },
             { label: 'Colleague & Manager Testimonials', tag: 'Section', action: () => jumpTo('#testimonials') },
             { label: 'Startups & Teaching Ventures', tag: 'Page', action: () => { window.location.href = './startups/'; } },
+            { label: 'Technical Blog & Articles', tag: 'Page', action: () => { window.location.href = './blog/'; } },
             { label: 'Contact & Schedule Meeting', tag: 'Section', action: () => jumpTo('#contact') },
+            { label: 'View / Download Latest CV (Google Drive)', tag: 'Action', action: () => { window.open('https://drive.google.com/drive/folders/1XfmfWf7D9TBm6izT0qkpgJavuQ2yHP8P?usp=sharing', '_blank', 'noopener,noreferrer'); } },
             { label: 'Toggle Light / Dark Theme', tag: 'Action', action: () => document.getElementById('theme-toggle')?.click() },
             { label: 'Copy Email (abdullah.abdelhakeem25@gmail.com)', tag: 'Action', action: () => copyEmail('abdullah.abdelhakeem25@gmail.com') }
         ];
